@@ -1,0 +1,672 @@
+{
+  "keyword": "betrayal / betray / betrayed / betrayer / betraying",
+  "history": [
+    {
+      "t": "2026-12-04T05:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 0
+    },
+    {
+      "t": "2026-12-04T06:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 6
+      },
+      "total": 6,
+      "per_hour": 6,
+      "betrayed_total": 89,
+      "articles_with_count": 89
+    }
+  ],
+  "latest": {
+    "t": "2026-12-05T04:40:12.658568+00:00",
+    "counts": {
+      "reddit": 0,
+      "twitter": 0,
+      "news": 6
+    },
+    "total": 6,
+    "platform_labels": {
+      "reddit": "Reddit",
+      "twitter": "X / Twitter",
+      "news": "News"
+    },
+    "recent": [
+      {
+        "platform": "News",
+        "title": "Democratic voters on Schumer\u2019s re-election as Senate majority leader: \u2018We feel so betrayed\u2019",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS25YVldiZmlFREhRUHJwVUhBc0lWdFRJREtzSkRsemI1QW91UURHMENlYWpDcFVkRXFoMzY3T3ZKMnFwVndLY3ZUcEQ0UnlsQ1JVbDRoTHpQNi1PQ0x4S1dySjFYVF9VWUFoSThoUEZFRkhrUTl5dVdkLUlSbWVXMnpfbjM4dS1tczRNMkZhXzNhZzJKQ0JBNHF6SUM2b3ZvUGhXUFpNNHp0SmFuOEd3Ry1yNGQxbk5pMU95ZlJiOW1HZw?oc=5",
+        "snippet": "The Guardian \u00b7 Fri, 04 Dec 2026 22:10:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "New novel 'Luna, Phoenix, Queen' explores love, betrayal and Alzheimer's disease",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMU9rNGhKbTdtM0kwcHh4Y1BOamplMy02bE1GV0tHaVQ1STdKRUhGdHNKcU0wZV9OTWludU1waDFFWENndmRjaUdVOVJxb3U1NXpweXNGdGJTUDVJTkFWNkJyQUtmWlkxaFZSY1ltR3djSC1STzBNd0kybDVrR0FfUlNn?oc=5",
+        "snippet": "WBUR \u00b7 Fri, 04 Dec 2026 17:07:45 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "A teacher\u2019s self-immolation and the betrayal of the Chilean working class",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxSUtZZkQ0VENyeXJPUnYxblczY19wZklYT2VUaldaaF81eExZQzY5b0V1MG5EQ3ZuWjN4b1Z2YmRHV01xOVU1VEp2cklHTzU5TlFJZ25GUmpESWJYXzlCd0ZMdWFvYnpp?oc=5",
+        "snippet": "World Socialist Web Site \u00b7 Sat, 05 Dec 2026 02:40:59 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Betrayal in Bohemia: Jan Hus and the promises broken at Constance",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSldoaGRGa193d1hXMGJ1S2FlajE2S2x6NGZaVTJnYUo1MjU2RTJMOFIyNEJNWHV2MzQ1Zm05TU9panoyQU1oU05Ia2RWb3IzRFNuRE9NQkhKOXcwRWlHZ2J6bWlFWmRQaEJnN3FzSVRDeTk0dVJFN2NNc1pBZUo3VXZRd3hNN0VoR2V2aW1SY1k?oc=5",
+        "snippet": "Radio Prague International \u00b7 Fri, 04 Dec 2026 23:11:57 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Star Trek\u2019s New Enterprise Captain Faces A Betrayal From An Iconic Hero\u2019s Son",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14UHJKN1dsLXhRSUh4MllLWXBxeTIweEZiQWZNcEs2akJJMXdwWFZwU2pCWlk3UUljeE9EbUk1TWtGeXhGTGdoV3ZOMkd1UGY0d3R3a1VIQ1hPN3plMXZHSlllV09zYVdTRmhBNnpIQ3BkRmhGMVF3?oc=5",
+        "snippet": "Comic Book Resources \u00b7 Fri, 04 Dec 2026 22:01:12 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Survivor 51, Recap + Episode 12 Spoilers: Blindside Vote, Devin\u2019s Betrayal, Family Love",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16UVFUSlpDODI2SEdLZHV3cU8tREhKSThzZVFlM0txUUwtc21jaVF1cmwzSVYzLTdHZkNfYkR0SlVMdl9WdUtxSnZBb3ZaSElYODVzaExMdVJxdktIdjdpSQ?oc=5",
+        "snippet": "IMDb \u00b7 Fri, 04 Dec 2026 23:45:41 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Aaron Gordon feeling betrayed by Nuggets would actually be ideal if true",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0d3MHFCYUNuQkZMRzR1enRPQWlIT0E0dXlRR1llalY0aFJYQS12T0pyeVlfMnZDMVNwR1NNbGw1X1ZubXBKb2VZN3l1aVVWeFY0MzAxYmxlanVBUFVtekctTEE1OWkxZjBlMFdNY2NkNzdEYVRsR01RR2JPWDFXdE4wbE1Rd2dDeExyN3R1ZzhNRlVjRU1ZOQ?oc=5",
+        "snippet": "Nugg Love \u00b7 Fri, 04 Dec 2026 21:00:01 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "A Small Caribbean Nation Went All in on Trump. Now Comes the Fallout.",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZUwwcERUbXpEdnNjZFJMa29uUzRTbzdqWFJVLTJBeV9iTEhRMWlMb0ZQNENCek8tQklBa3FKQnM4SjNMa1oxbWNYOVN3SnZOMktZdEVhS1pkaGI3eEpzYlYzbHdCRHJ0dG9vR0R0VTZZc3NvalF2ak0yX1BkbU1MNFZVc1ZfbEYwQmc5TXdxWTZZUnVuQVVZbw?oc=5",
+        "snippet": "Politico \u00b7 Fri, 04 Dec 2026 05:01:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "B&b Spoilers Friday, December 4: Li Uncovers Betrayal, Taylor Goes Berserk & Dylan\u2019s Bold Move",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16d1BpbjhaMngyYnFJcXotY3gzYy1xZ0p5QXFQaHBsMWxLdFpoVE1meDVMVVEwYS01TnAzUGZxUzhGcFB3WV93OGhObW9tbHZWaFQxNVFTV2FFZUJxa1gzQw?oc=5",
+        "snippet": "IMDb \u00b7 Fri, 04 Dec 2026 16:55:25 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "The Bold and the Beautiful Spoilers Monday, December 7: Steffy Scrambles to Explain Her Betrayal, Finn Makes a Vow, Electra Learns the Truth",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LRllnLUREV182WFYzM29WUjYtYXNnd01hY1ZfNjkxWks2cVdSZEhMRHNjWmpxWXJVclZSU3VfZElTVEY3bXNQUG5tZjNZcFhuTVVCZ0lUajNtSndwczF0OGJtd3FKbjQ?oc=5",
+        "snippet": "IMDb \u00b7 Fri, 04 Dec 2026 23:43:34 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Heartbroken Husband Details Betrayal After Dedicating His Life to Wife Now Accused of Faking Cancer",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTlBNU3VjSzNERHU5dDBiWTdnQ08yaV8zbmtaZTgzQUdSRDlnZE9KWjh2eFlGcVV0N0dkaFpicGdTaUZKRHpWb0tuTkx5OFRwV2RabWVNNS1PWkFNZ09vdDB6dDd4bFdiNGc2WVJOS0tnYkpsMG9yUVIweS1SMVh4MXR6blRTeE5YcVRqZm4wc0tVcGV6S2I3S25iMHB6ajJzcXF4SEtCMkphZw?oc=5",
+        "snippet": "People.com \u00b7 Fri, 04 Dec 2026 23:52:33 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Hannah Kobayashi\u2019s sister calls documentary \u2018a betrayal\u2019",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYmUzTzQ1Z19KS3NrRkJrN3p1bS1saXdMNmVSdExEQlFQV1RwOXlCTHIzdHM0WlFKYnlETkdEMGVfR3VkX0t3X0wyUW5YVVFoS0FMNTlRRnlnYnAxVGJTalQ2QmpxZkppZTBINXBjS3U5VnlFZjZsRDRWOTkxVjQ2UGt0ci1GaWdQMFVlYjRR?oc=5",
+        "snippet": "AOL.com \u00b7 Fri, 04 Dec 2026 22:39:41 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Dad Teases His Beagle With a Treat, and the Look of Betrayal Says It All",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sYTVlSUlma2JlTFhZbFNLQWlfWGd1SjJ2c1VJNVUzeGkxVzdfdktzZS1oSEotcHN3M2FLclh3OGtwenl0T2N4dk9fQ0YyZU11YktEOExvZWVJTU5XMTh5ckxGTkVoaDRoTzFQZ29yeTJrWm55bk81cEthT2E?oc=5",
+        "snippet": "AOL.com \u00b7 Sat, 05 Dec 2026 00:14:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "DMK felt betrayed by Congress: MP Shashi Tharoor",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWmJtXzEweHZ3dDJOLWtFTjZCVlhjXzlPSWpBYU9BaXA2dWlkelZqcV9CeGJfdnR4U0ExV1puTVQxeDBWaVJxTTZkVHF5OTY4MUNBV280QWxWTnlaX1BieTl5ZGNPNE1HMWZoNjVjSXdnUk55UG1vZUNVWkdVVUtUVmZxRTlKcmhDaVhNVlRlcVRiXy1JSlloSERtZjNFRE51cE90X0EyeFNad9IBtwFBVV95cUxPZnNvbzBUNlI5UVdJakZESFJVS05XQUFTTGRKNENGQ05RWmxHczlhbW9QWnY0TzJpSVdVcXVHZDVBeThSOFV2aUZrLWxXQXpwZ0NpUmhXeVgtR1BBdVlJVzBPLUpoMVh5ZDFYendfSkY3M1pXaWRSMXlZZzFWNG9odi1fcHBRZGVILS1XYkF3cGhFQmNPN2ZRZGZIbm9XSUZ2Mmd2OWtjMnBjS3BudzRBU2ZZRDJlZnc?oc=5",
+        "snippet": "The New Indian Express \u00b7 Sat, 05 Dec 2026 01:22:21 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Sheldon Whitehouse\u2019s critics see betrayal. He sees progress",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbk9RajQ1X2RDTUozbEx4cVNTYV9RMmREaVBiM3g0WDNBS0pQWTY1anJNeUV2a0JpUUF2d1E4SVFWRDd2aHhXbzY2TFFjWGVrUHlHTS1FdU1iUzRJVEU3ME9jdk16WmNldjZtalRXU2VCVGN5LUIxOVNMRlBQaHFmbkU2ZmlYQm5Fa0o5bU40aHpMMUdKdHFQN2RCRVQ1Ykw3ODZ1a3ptVlZYYW5rUW1RUzlaRDBIakI2cGJWdm5ybGl5OGJVeVloVGctX3Y3VDA5UzdBZi1yVW1uX0RFV0E?oc=5",
+        "snippet": "The Providence Journal \u00b7 Fri, 04 Dec 2026 11:06:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Dayanidhi Maran calls Congress the very embodiment of betrayal",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNakM3dWxUTEh5Qnl1Q2t0bllFVFdxNjc2SDE1LXUwM2FmUkV6LUFBOC1lVzVGM19LejFQNGJsQTNrQUs1ZzVHeVk1czNUSlFMR2NhNFlwZnNvQ05Nc2x1RHNtVTRxMzJtS1Zja0tqZUVyckhGYlBlLWxxb1poZThLa3ppd3pHYWJ1VzZ1ZHF0RVFZUUJkSG1EcDZrYnRCakVFYXdLcWpXajk1QzQ0QjBJV3dlaExDOG5ZRDgtTWZ0TGVlNFh5M1ZCa2tLZWjSAdMBQVVfeXFMTktWTkYtdkxkb2dGMTg0OXNMcGZBXzQ2eGNYUUNnbUpMaWF6Zk5xMVBJY3hFTWI2ckgtZTlRTjBKRDFTRDVyUWhtYTFUQzdlTkE1cnZYaDd5RU16RXhMWVlOUXY0eWwtcXRSRHdwcnBZMTljMHJYNGRfV21fN2tQMUoxUTNEVGllMFl6cWJ2Vi00QU1nQm56MWNXTTlWNnBKYzhfN2M2UGxWVGFWUFRwSnd4b1VPcTBXQUxLd0JEbTRaa1lxZnlpZEZOM2JXVzhyWWZWWQ?oc=5",
+        "snippet": "The Hindu \u00b7 Fri, 04 Dec 2026 17:54:25 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "DMK calls Rahul \u2018pappu\u2019, says betrayal was always a political trait of Congress",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM3BCdllpSlpDZnVzTWpSM0x6M25iOWVpM1RXVlhMWHZ5VFVrel9zdFRJc3BoQ0hqM2VGVFZYd1Q1RjRkRDNDbkZRNWkzbVBKR080WWRXQU1KazJjSFMtNUlqYmx4dS02STh3SGtubFM0X0tQMUZrNFRXaGVZcm9EMTJDSUxDcVBOcVZWMzNvZUlLLUplMmtGU05YdjVzamV4SXhKTU1VS3p2SDVfM19tTXZoNlpxNlhDRnhremV3NklRaldkLTVwM2t5ZDZpdWdFVTFlRXdGWkgyYmVwVXdraG5pRVdyd9IB6wFBVV95cUxQQ2RSbUF6SldjNUlOdTB0RF9QQmtOTTEzeG5nbVV2MEFhYWRKbEN1NThWNjNBZGNCc3Jvb0R3cUZ2ZUtrZ2JVdF9MODRKVElfVktuVTR1MDBRNkJHdUhGNDJOcDU0UDBYenRpaWRxZjV4UF90eVNuNjQwakJRMkY5R2dZeHhhZ2ZiYmlzQjlvam1HTl9yYk1DODd5N1NwWDFkbzRkcmxld1lCeDhMTnVJRVdGbHV5ckt2V1NaaG9xcU94WjZybHUxaGhUX1NiaHVzZHZTVk1IbmZXNWsyUC1Ia0FTTXB1TXFNOXI4?oc=5",
+        "snippet": "The Times of India \u00b7 Sat, 05 Dec 2026 03:16:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Charanjit Channi accuses SAD, AAP of \u2018betraying\u2019 Punjab over delimitation | The Daily Guardian - newspaper",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZldlajJGUGJBeVRQVURhYWRCb0lsWnJFcHJpMnhvbmNQaFpyOVVFRjBPZExKSHppdnp1ZnhIQUs4S01pdFdxeDBYWDFqa2VNaVNNZWJhRm1ROGRBQWpjRC1mTjl0LUxwR2hfRVQ3M2tOMlJMYzRBZmoxTHlVLTVDYlJHMUQxLVF4alA5bFktWTNKVDVmTzA5dnI5YTZwYTJxb2NGeUptTy1OLWdBcjFLWDRWWXpWblhZQUlRdkFPSFBYREtXTHZ0MUE2aw?oc=5",
+        "snippet": "Magzter \u00b7 Sat, 05 Dec 2026 02:40:09 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Betrayed Samsung Fans Furious Over Koo Ja-wook's SSG Transfer",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMmJ6dDdxcXJoZV85a2xTdVZoa0FST2xpaUdoWXNTUE1lRTZHOEVUVmFReHlKSmQtT2o4QVZtcXhOTzBqazVvNFR5QnNLWTN2bXhlNHlydjZpdVZ3MzNGRkRoWV84Q0F1QU4xUjQyYmRDUW96TVN2bURYdGVqak95NVdiUGstdw?oc=5",
+        "snippet": "\uc870\uc120\uc77c\ubcf4 \u00b7 Fri, 04 Dec 2026 10:42:30 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Hannah Kobayashi\u2019s Sister Blasts Her for New Documentary About Disappearance",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdnFheE1iSW43ZlN2dllZQTBnWUhVWW80ajVrbU5JWHhVckZJczNaQXJPaVZkM09OanNkMUh1ZEtOSUdVX2laRml4Y3RxYklCSXRmNHgxblUwdU9OUGNhbWFCZC05ZGhvcWNuQ0xfU3ZqeUhUM25rOHF2VU0zWHRyUTJlSjlUMTVvSlgyT1pNMTZVU2d2UXRkWVNHTTlsSmZWX2NSeG10R1FXNzVIZmN5dEgtM0tpTTQ?oc=5",
+        "snippet": "People.com \u00b7 Fri, 04 Dec 2026 20:44:19 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "TODAY SHOW BETRAYAL | Globe US - celebrity",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oc3Bmcmo3cjQyTE5rcVpRN2xZQ2pWbXpBVkhNWG50YkswWElxcDJMSFdWM2JSQzRrRVYwMWxTMThMbE9lUFY3dWtaZDJVQ1B1ZFpoWGVNMkpBbHFEZEZmZmdIWW5ya0tXNzBIN2hWamhodzJJTXNEWVFn?oc=5",
+        "snippet": "Magzter \u00b7 Fri, 04 Dec 2026 08:41:18 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Survivor 51, Recap + Episode 12 Spoilers: Blindside Vote, Devin\u2019s Betrayal, Family Love",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ3cwb1VGY1ZQMkJFQmhWc24wZnZFVUV3R0d1NUdKc2syRjR6MTdOY195Y2lXWm9wbzB5eGs5T3Z1cm9GeVY3N2lkcTNvNnVNUzM1M2xFcl9oak1fN1YtTnpvZGFDb3RjcGdCakV0VnlfU3dQN3pILVFmOGJDNXZtYXJLREZSSFltWTN0MW5hbWVXMXNNOE1Cb2llVGx3b09lbWtuRlBQWExzeFIyT0xRRWJTcHpHMkpYd3VtSk1kTEI3bmdYMEp1MERwM3piTU4zVVlEallMd2E1Z3VfWnNV?oc=5",
+        "snippet": "NewsBreak: Local News & Alerts \u00b7 Fri, 04 Dec 2026 21:32:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Taye Danda\u2019a Aredo: A revolutionary betrayed by the revolution",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeVZxWFdYZUtNcWNQT0lFdXhPZlFhbUJYNlpUYkk3VWthTHVaLWM1Tm0xUVdmTUJfVVJDckcweDhlYzZBLW1UTjBUME5RS3ZoZkJVZ3ZNcWRlMXViQnZxcEJMWmxVeTNsS2VDT0lOY1drMGpIdXpPOE1Lc1l1YWlqS0owRGk0bVlRcjh5U0Q5VGE?oc=5",
+        "snippet": "Addis Standard \u00b7 Fri, 04 Dec 2026 10:53:26 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Video | Anatomy Of The Big Betrayal: Inside The Delimitation Political Storm | NDTV Chai Stop",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaExKQmN3eFVxaUVocnhqWVNZcUdzU1A0bjJpY1ZTU05CQVowZURheUlKcGVSMzQxODNuYVViMU9SQ2FoMWdKdFlKVWppdzRMRFJBMmZNVW1mOFNreGxDcDFNZGxtbGNsZG8wOUFrRnR1dHhfVW45STFyaU9jUnNtU1JNNU01X1dmX3N1aXdHZkFWTzRXTXhVX0pKM2RqNUtNZVhnVVowV1VBVS00Zk9ENGxla3ZjTEZr?oc=5",
+        "snippet": "NDTV \u00b7 Fri, 04 Dec 2026 14:02:57 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "The Bold and the Beautiful Spoilers Monday, December 7: Steffy Scrambles to Explain Her Betrayal, Finn Makes a Vow, Electra Learns the Truth",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNWUFVaENFbE1vWkhiMHZrZ1ZnNVl3Z1lYdFpqYWZBMFFGbjdUYm93RGxSN3hZNjZfUTRqZ3RwYUx3TXh6dkV3LVNzZEw3dEQ3Z2xVY2drSjc2R2NoT0RFVDJSenIxSS1mSFNsRldmeEVGSG9uSlVNSW9uRGo0c21sRUVmOVRmdngwZlZNMmc2X1RBLVNEZC11VjBESzlqelU0X1NjTl9WQ2x2Zk5KQTllSDQ3dkxwMlJXdmViTGkzUFJRSHBFMFU3V19SRnZULWZob00zWHJfTE16RnhCVW80MWRSN3AtWXVOeXpfX1kyQVB2SXlacVE0akdWajlldWpON1hkZXRLQzhFZHlhWU9nc3RDYWo4aGJHT3c2UmZkZmpLVVNPYUp0S1Zn?oc=5",
+        "snippet": "NewsBreak: Local News & Alerts \u00b7 Fri, 04 Dec 2026 22:03:05 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "6 yrs of trust, betrayed overnight: Domestic help held for Rs 1cr theft at Anand Niketan home",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNc2l4LTNLcmxYbmlyWE9rWVAzZHNBR0c4cEotaTl6czItbVRUMXJHdVdtZmYzME0wZGM4WWNMWlRfcWR3V05yaVhTSzlLdGR4ZGt2UldRV1FrMmRpajYzX2g5a3gzdFVodWNtQWg4bDBTR21LY1F3MS05S3BIdGxnY0xQU0QtVXdqbGVWVTFVcWIzZzdfRFJ3bFdmVmxiLTlUT0ZFSUVOMlZoQ2xoZ29pZC1WdXdXbHpkT2dxaGZrbFI1Vy10TkQ4UVNtMkQ5RFczSml0Y3RrYXB6bV81RVlra01yb0JfdndCX0FVMzE0aFgwS1cxYkU00gH8AUFVX3lxTE5HZDRoMG9iWXdsVllaUVprM09kbUVLdlR0UGN4MEZ3TF9qNEZTdnl3TlY2OEJ6QmM2XzBnSk9NVDZYMTEzMk94NnZXaHpkcGM0Z2t2czNjYlp4SjdTcl9QTDBvM0ZJSU9HOGN0UXI5ZVY3RkR5OFBIOUxpMzh6cHFRNHJ4NUd1UmtjMmFFbHpxalNZZ0pVdE0tU25GckZ1Qi10aXd4R3NpekR6SVV3UE4tTW51UmliR284OVRrbXhGVlYzenpUa0hURmdSelpqSWhXa0Y3OHdDR0VHTHdrbmlpUHQ4NmNKdjI2Q0g3emdsazJVOGo1MkFEVk0zeg?oc=5",
+        "snippet": "The Times of India \u00b7 Fri, 04 Dec 2026 18:38:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Hannah Kobayashi\u2019s sister lashes out at her over \u2018betrayal\u2019 for \u2018full story\u2019 crime series after disappearance",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTExVbWRyTHlmbTBTenRpOFUwSzJGWWZzNlN3NlphbXlDbkNHdnE3a2Vfd3NmdzBfeGtLM2VmdXFhektEU0dmamJidG5UVXlTNXJWaWxkTG0yVnItYXhPaVhuYzN3M3UzVm9NTGZENEF6TXlVZWRpSmlWSjJfNmliYnlydTNvZXlEX293aWI4OGNwZDBrVjB3bTRIOTFXOVkzNjNCMFFHRE96UWNodnNQUWFzcUFsTGRjeE1LeUxrcGpDaFlhOWNlX0FFcFhFOUdjVjB1TVBXaEtKRXc?oc=5",
+        "snippet": "New York Post \u00b7 Fri, 04 Dec 2026 06:27:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "'Betrayed voters': Mamata apologises over MPs cross-voting for delimitation, vows action against Kirti Az",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOU1RKbFcySkFGSVltNXRZem1vbGVzVXNqaHRwUWZobjJVZEx5TWZSR0k3cWk4aVJ0UWhuTXRaYlZxbFJKNkRsaWVsR3ZyaDN2LU13dzN1ZGdCRGdOcjNkN09qZHh5Y0pjYjY0c1NoY3JDUERqYjY1T1hHSUZlU0czcnNrTzZpbE9PNzUxV01ZUFNZS1UwWlhnWWRSbk5PUnF0SlBzTTdMd2NvaENwb1NBVjVqSDZVdUFmbUQ5aE1NU3pGR2Y2bEVDRkVJdDRxUGwxQXE5UmtsN3ZGV0NZdlFrSG0ya1RRQkFrWTM4RTB6V1pWWGpwMFA1bWdNZXN3N3Y10gGGAkFVX3lxTE9EX0pyVjAwVXFOcHhlVmw3NF9HalpxS1BqcU5yVHlFWGZuSmg0R0xfV3BEd3ZVZ1dCa1BVUVNLUldxZ2x0XzNkOVExM3BDVFRJS2dISnBnWnJYLTA2U3ltY1RkdXFaRm1EdGdOQmV5WkhXNms3ZGhYTmVVN2dkUVMxVV8zSDlFV093TDBtTmtTVDlKNjgxb3I2Y1RTYzBPNDVwU1pKdEp4U3pXd3NGMW8xLWxQS1VMSUVNUGVMTUZReVB3YnAyZTBnRlNEV2RyTXVkNTcxTVpzTC11cDIxTmo2U24yM3VuYXdYamtpeXhGMWdSbUZkdzRKMWFuQ0tYaGlpV1AxQkE?oc=5",
+        "snippet": "The Times of India \u00b7 Fri, 04 Dec 2026 12:25:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Those Betrayed at Dawn\u2014Words and Songs on the 45th Anniversary of Martial Law",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBUmF0U21tQ2hyOEoyNF9udzRkSnNxVFpkeGFiV1RnNEdZWjdTeXp1QTVrVTg2eWdzNjVmV1hSME5WS0h2RXpSTGh4WVpON2IwQksxZDR0T1N3OTgxR21Z?oc=5",
+        "snippet": "Visit Bydgoszcz \u00b7 Fri, 04 Dec 2026 13:04:53 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Where Rebecca De Mornay lives now and her property moves",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaGRzTkRGMzZCYkduZVQ0SHpCVS04eTY1ZFdkMTZfaFQ0a3cxcmdSWG1rVTlUdDNKOXd0M2xiRDBlOC1FVDg5QW43QU1QWHJqd2xCNjNpbktoWmszWUo1MlkyQ1V1VFZ1SUhRbDE4Y1BDZzd6MEctOFhfRXpPZ3owdzM4eUp0ZXBGeVN5VmV0VFk1UVFTQmh3?oc=5",
+        "snippet": "Real Estate \u00b7 Sat, 05 Dec 2026 03:08:51 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "'I apologise to people of Bengal': Mamata Banerjee accuses 20 MPs of betraying voters' trust over delimita",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSFNoNTFYeUZ6bnFFd0ZUV1FDbmFIdFdrYkR5V2hndGZ2SXdXUURwVVphMVoyNDFjbmNmcnk1Z0tReE9TVFJFaV91YnBZYUpySl82R2xpRGtwMVdxSFRqWGdscDAwRkFwR2k1aGlpU0lZUXV4akFCZTlnMVZRd29pTGcybWw5SGhOWHE0d28xSEpOOWl5NUZVckZyUXItd3hUNkt0MGhmSnpUZGdUU09iNzlETWpMTjhsNGJEcExjZzZzR0JQNDNHTXdJUnpIRXF5c2YyZERwV1Y2LXctMnFpQWsweEJhdENKa1R4OUhDUkZIM0hNRGhWOU1wdzZ3YVhhRk5FZmhZSzdsOTI1djU4V2lEMUxSTll3MlHSAZMCQVVfeXFMUERldlY5dlRVeS16QlAxcGtVc2dNeTNLWjl6UHhzZDFBcDhCLVYzeEZiREs1YlR1TlFWbVZUa01PbVZ1VWtRVHRvUWJSNzBxX1JjazJVeU5hMmlUM0duaGQ5UEhSTmtCUmxYRjlGT1hQWHBtcV9OSmRRUU1SaUc3RlM2Y05GWi1mUmw4cjNsVmhrYWpTcm44ejhyY1ZSZnhTV3BscG55T2N1RDRaRjBGendXTTVRNVJ4WmF4a09iVi1iS2Z4MXhuRmZzZ295SU16aWxUR1VsMTdtcUFxYUpWVlZnVTY4dmhGRkpDTHlJb216N0IzMEx6NEhCS0t2djQ4MjZ4WW93UGdKVjVrcWdQdHpGOFU?oc=5",
+        "snippet": "The Economic Times \u00b7 Fri, 04 Dec 2026 11:48:13 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Delimitation Bill Row | TVK Condemns Vandalism, Accuses DMK Of Betraying Tamil Nadu",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSDdZcVZmLXdtUUpYWHZEMzFTd1R3MnZESWtGNHY5WTZHRVlic2p1SkpZV0UwS3ZaejIyNG91elh1NFJocE9kYVRUNEptX0hWU1hYeGxaM0ptbDlSZ1Bwc1p6bjBaalVHekk5TDZaR1ctdVhUYTRGZ1RWZnJBQnk2XzljUjBqa1JPQ2NpR3hkVEd1cEZlX3hpWTk2ZnA4TnJ4ajVjQkdPdWEtWnpGZS0wLUtndXhvaTQ?oc=5",
+        "snippet": "NDTV \u00b7 Fri, 04 Dec 2026 05:42:11 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Kanhaiya Kumar questions integrity of MPs who backed delimitation Bills, says they have betrayed Bihar",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUXhuUXJ2U2t6el95WjRPNmlrVTJlNDZVZFowZTV1cmFtSDU0ZnVPbDVMSDhtY01tS281SUNQLS10TVB1YUNtYWRyWUoySWJiTVdCNEpfRHdTcjhvazI5dkhrbVhETEEwYk9rMnBkTEpXbk1FT3ltYnlzM00tVThZWVVIVmZlZ3o0cFB5bTFsdld3azhNTlphUmV3bXMwZnhlQUh0Y184TmxmX2JPaFdoUG5LY2NfbWVSbWZObGtBSVh0Q3ozaXk1UlNLb3ljcFhXaEdJSHhnd2dRcEc1UlAtWFNVY3NDQ2RsY3NxeXN6NW02LUR4TS1YcW9R0gGAAkFVX3lxTE9tbEVYSHJ0TU1mZW5tVm9yT01wRzFtbVh3MTFULVlYR0lWMWppM2hJbXJFdFBRYVAwdGYtQUhuRWJUQ0FKRlN3dHI1My1zQlFxTFBidGROUVlpQy1Od3Y4azU0NnZ3U0xXY0V5ZGEtRjVleWIxVEtyOFFjYm1LUGhYalhMSDN5OVBwaDFCRHdxX2lubElVelZmQVVjN2Vkczc5cWdEWkZhUUxJMkRRc1VDSU9LN0dzcEI3RVBBWkdEMXJielNYLWp6Q01haTcyM092UktteWV5ZC1uS0t1Q3NvV1FVbDZMaVBqRlV5SlJVVFNBVWJDSUdjQlNTRkVoeXE?oc=5",
+        "snippet": "The Hindu \u00b7 Fri, 04 Dec 2026 12:54:52 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "'Congress synonymous with betrayal': Stalin hits back at Rahul Gandhi, says DMK 'will do it...",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONTdsX0lLLXZaLW8xb0pXQXhBQm5WTUs0R0s5dGpBMVlpUmpXUGpjVGQwc2ZJdUU1Y294RFh0UUZDYlg0LUtYeTU2V255T0QwU3k4TTRPMUVmaHFfVEVDRVhHM1lYaUZDYkIwSXVnUlNwMklvOFFVdC0xSjdHMlVRZzN5LWNlTEkyS0toTW9MSVJQRHNPcWhQeGpjYUZLck8zX1lGdzdmUTY4enBvMUd3RGo0a2tpLXV5NzNpMF9tU1U3U1lwT2xYWmU5QmVGU0hFZ1hZc2ttRjU0YUtoXzJSZjdjeWjSAeQBQVVfeXFMTjU3bF9JSy12Wi1vMW9KV0F4QUJuVk1LNEdLOXRqQTFZaVJqV1BqY1RkMHNmSXVFNWNveERYdFFGQ2JYNC1LWHk1NldueU9EMFN5OE00TzFFZmhxX1RFQ0VYRzNZWGlGQ2JCMEl1Z1JTcDJJbzhRVXQtMUo3RzJVUWczeS1jZUxJMktLaE1vTElSUERzT3FoUHhqY2FGS3JPM19ZRnc3ZlE2OHpwbzFHd0RqNGtraS11eTczaTBfbVNVN1NZcE9sWFplOUJlRlNIRWdYWXNrbUY1NGFLaF8yUmY3Y3lo?oc=5",
+        "snippet": "Moneycontrol.com \u00b7 Fri, 04 Dec 2026 06:15:21 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "The Betrayed Constitution, Politics Adrift",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEg0Q2R1dXZXUTJydzFFY2RHdlB0T1c0T3BsLUI2dDA3ZXFxYzV2bjd4dGtNaVVZVGF3bUlLQ3JVSmFrcS0zTVZoZENxcGwteUUybWFkWEhfT3VxQmgxaDRzZVhSZW11d2ppSVBDT2xjYV96bkh1RlRya3FDUjBGelZrbC1nRmdid1BMMTJUT1kzNmY4MHNrRDBETFlBQjYzeGN1Ug?oc=5",
+        "snippet": "la Repubblica \u00b7 Fri, 04 Dec 2026 10:05:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Wife and Dog Trailer: Benedict Cumberbatch Family Betrayal in Theaters February 12, 2027",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVnQ2V3JnZ0p1UnJSLXRHeDk3cGhzTkFtdER5ODZ1dUZ2SkNQYl80QlpQQkpmckxERFJLN0VkWVV6UGJfYjlwY2J3NldQN3RZVm8xdHNHbGhGSWdQOTdxNDJsazhuS3FUZHZPQ2ZUcEwzeFVRVWo0UHhlTU5jZE1JTnlrSDVKQ05BMTY2R2o5M2FUNDRDZ09LX0t4MEFMaWNNbHZqUzVhY1pUNlpSLXJ1VGlHYmE5Mm5CWUE?oc=5",
+        "snippet": "stupidDOPE \u00b7 Fri, 04 Dec 2026 16:22:29 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Betrayed our trust: Mamata Banerjee vows legal action against TMC MPs who voted for Delimitation Bill",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOYnlHWHNzaGxZRjhsb2FEUkhNdHNKV2t5bENpTmNLMkEtQzE0V2Y5N1R2UFVNWHE2LVhSaE5oMVp2NlRzemZwd1VDLVA5Y1hvRWh1NEs5blpHM1YyZ0R6ZjI4UjVOSlNfdTg0NmFrY1g5RVY1YndJcHRMMkFXdWQ3eVBpVDZtb2NKQ3NCMmtaZkJ0cnFtTl9XeEgzcl91R1FqczBxNTFtSFpnNWptOG4yUGZIZDR5TnVrN3BoMmxQYWR1OWNwejdFdW5Gb0t4UjdOU1VCdEV2SDJpTnI1RnA2R05GekwyVkt4ckJSdkdyQXk0V2RtT3p2ZFg3bmJLN2g4NWxoRUhEd2NyRTFy0gGSAkFVX3lxTE9uN2swcnZZSWxvVmRNWWVQd0VYUVZTcEZvTEdWYzhHdjhtQWI0S0lLUkc0MHl1dnVjYzFRczMzVWNqLXhyU2dMeWxaQjhwdzlfZnlVdDJvVm4yeG1vZ3lQclk5a21VQTUwaXBjSmJhUlFEb0I4MUJOOVdXNDZjRVZrZ2JQLUxqZ3pxcmdmSHVwUWEyQ1NNS0ZSOGRCUEp4OGJ2RlpRZjlMWFhZNTc1VEFZNTdCOEw5WFV4UEdFMzZ2QWVpbURzdDRubnE5MTNnR2NSSDVtZlRwekJuclQycHVCWXAzckE4Zm4wcXVUSTkzaDB5VjVOYUdhTjQ2dmJkMFd0NWZJZUh4UTR1VjVvaDQzb0E?oc=5",
+        "snippet": "India Today \u00b7 Fri, 04 Dec 2026 14:35:25 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Rahul Gandhi calls out former allies for backing delimitation linked bill and alleges betrayal - India Today",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFVmcEdYc1FZZzdiODQyaVZPa1NZNnVienZKQ09NN256bnRsNzktd2NzZ2F6Mm85QVJBbjg0SGRyT2xaUV94cW9YTnRVQmRienpQNlFsd3BtSWYwLUxySE5lbXlFcjFTaGRiSk04RlJTR0doSWlZMnlLbGNwZ0d2LW1SQ1hBQmo4clcxejJWcktoWXN2QmlrYnYwY1FuNnpXZ19PLXdlT1VyeVNOQUVQamxhNWp1SFFQbkJrcVdlNlMta2lNaHN0RzJmY0c1dVN5RDA00gHYAUFVX3lxTFBJUnZMTU12TzR5VlM2Y2t6dW53WkdaRTFSRlhvZVlZTWluY0VRYXVmS3R0QURBZEpTYWVRNTNBclo2UVRRQzllYk43Qlk2QVN4MWxLUm9PM29LcE9jMWd4ODkxc0VFZk9GR0ZSMzhkRnFJQkxnczloMGJOeTdTN0RhNXhlWENrSUJQTXdQR3JpOFcza3hDaE1oRDhqT25CNkhJVnk0eTlQR0wxX0g5WXo4d3hfMDJoUVRXNEl0Uk5ZN2R4cEljZ0tlZEhUMVY5QldmQVdRcTA5Uw?oc=5",
+        "snippet": "India Today \u00b7 Fri, 04 Dec 2026 10:53:53 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "'We will take firm action against Kirti Azad for his betrayal over the delimitation Bill', says TMC chief Mamata Banerjee",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYU1GakVUYlBpeVV4VDFUNTdzLThJMkR6dmRNOThxQUd4VGxZUnc0eFNiS3g2a2g5ODFYM2dCN1o3eE1uODFOZVFBS3VpY1F4aGJUZDRYWlI4M1lybmhHWko2a2hIS3RTQjBsVWtYMzBKUW5hSHBSVmEyV0hrQlZjMHdFTUJEaWdfaFZjaGhzQTl3TDF5YUpLUnZkaUdJbjdwXzItTVFjdVRRVmVOaVo3ZWtuXzAxZlcybWczWGNCeFhubXZiVmUwWG44ckpJbFBmQTJYNXhJN3hsdUREc1pYMjFic1I3aDBTV000ZktBLTNfN0ZKc1ZHTUxfN3Z1dW81UXFZ0gGIAkFVX3lxTFA2N1Q3SUVoRjNmT0VLU3R4SmM1UF9mdVBXVEtJTTFkSklzRlQzaE1uWnllWi0tMTFUaFZPMHpadFk2R19WZDZRVnlCZF9ZT1RsRTlhR3JpTnU0Tk8wY1phb0pydGdidzI4VGR2SHg0SHpGeHJ2UGEwLW5adGJzNkhjVnJNczRZZTFmeVVIVFhkcVVNVktCbUhxb2RPRjg3MXotT2ktX1h1aV90VXNJX21tYlVLX0cyaG9KOS1RenVSUElVVllCWFE1cW8tNExsTFlTMEgzcFUtcHpWRnFaZjRtWWpGOUtDenpoYWtZeXNvYWFTa054d3RpS1U5dWYxek43SDY5ZkV1bQ?oc=5",
+        "snippet": "Telegraph India \u00b7 Fri, 04 Dec 2026 13:37:18 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Ian Guider: Great ECB stitch-up is a betrayal of smaller nations like Ireland",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQXzNUdkZydzhRTHFPWFF2dWdSOWc1c1czc09qcy0tNkFtUnFGSnJkZVJzdW9NekhrZkJNXzNadC1mdWpxcE1xNk9sY1BuX3FaQ0NjUjZBeWpzRVprM3VKMWdSRFlIR3U0aVVMUkhiRUNSTlhhZnBLY3ZrWnVDUHdlSS1Fc0xtcVJzUWN3MlJwZVkyb0gwTUpZSmlSN0gydEQ4UXprVUU5QnMzSEVUelRkcWZDMA?oc=5",
+        "snippet": "Business Post \u00b7 Fri, 04 Dec 2026 05:02:15 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "With Lalu's daughter Misa Bharti and 2 other RJD MPs voting in favour of delimitation bill despite party",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSkpoQ3NRTy14R2dpQmlrV0RydHhGNVk3aS1Ld0J6S3IxRzU3ckNvNFVfekJQeF82VWxmSWNJN0N3QUNPMDlwbnNPakxKWUxBYnM3X0ktMUFTeFgyNVFFNlVfUXpEOENYTHQ4Sk45ZEtRQlBpNTlwcmQ0ZGd4MWtERDgxRlg1a01MMlZSaXJEMDlaTGN6RlNtTjZURHlJZkNhNG1yaF9Eek9hb2JrTmhyNFR6OUVEbEdzcU01VDhQSmh4NFdYNkhlM1VpYjdpMU92SGEyNXMta3hjazN3aXl2NmR4Z1J5XzBIeUFsRlVn0gHzAUFVX3lxTE1VMk5rb2JlRlRKSlRqTVNvcFMyRjhpWnduUXpJRjFCaGlsTE5VSGhPZHdVdlJZSjZNSWYya2VaMFJzdjlXSGtBMG9zWmF5TEgxV3MzcVhiNXJwb2pGbmI1MjdIRFNLcHJveDZIeTh5MkR6aGZZQ1JHYkM1eTh2alk5aTBuQy1tNW1fSmxMcVpIc090MHV3S3BzQkRpM2hvUm9lNVhROUtrUjFQOTU2WFhFYTc2U2NKUjV3T3Y3eERVNUVYeU8yelJaSDlVdkNFT0Fwa3RiZlJJd0x6czRDdHJBb3VjQkpwaFF3R0VfU3NvVlJHWQ?oc=5",
+        "snippet": "The Times of India \u00b7 Fri, 04 Dec 2026 06:25:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "UPPSC 2026: SC, OBC aspirants say reservation, migration rules have \u2018betrayed\u2019 them, left them as \u2018victims\u2019",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRW1kbVgtS05XYm9NVDhobmJYOWx3YXJweXZPWmNmX1JtRmpPUnhoRWFacDJJU0ZvZzdfX3ZvSjg2Vk44a0VDckJEcVRkS0c5UlZvTE9QdGU4V3JXdlRKMzNUQ0U2MlV6N0QtMTkzS0tIdVNfYWVBZGk2Q1d4MjdUOWw5dGs1c25iOVpkUGs3cDlRTGc1NEpBMEphYnFnOVFBTmtZZkdTSmxCLTJENlg1b1Z4RzducWFBOVJlMWloOWdrWWo4d0lqT0VLZEppcUhqMGRSdEVnV1BZY1JNLXJxb2pFNWI0SVhkUXFISkd3TdIB9AFBVV95cUxNQVVGSTQ0TjNVRkxGTHVBcDlTUnlOY2pwZ1B0SkN1d2hhZklFd1J0Qlh3MXVVTHZ1dkdRQzJSS3V4Y21Za3FzMmk4UHNncms1NV9QSmI4YmFWUUs2WWpPU2dYNC1ra3ZJUDV0STc3eVZZTDJNR2I5ZTFwVHN4X3d2MUp1Y2VORXBoLVlpN0VfbTVzOFV3WnN2aUdUeUVkSnVldlV1RjBSc2RhZE1IMFJDUmstWFl3Mk9IWkR6WGEtWEdMTEdEeXdfalZyNm16UjQ5WlNPYmVBNC1qU3REWFFubzRmMndZaE9FNGJZV2NuU0pqWHMx?oc=5",
+        "snippet": "Careers360 \u00b7 Fri, 04 Dec 2026 13:27:35 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "The Architecture of Devotion: Betrayal as Selfishness and Loyalty as the Pinnacle of Human Love",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWgzdk9ibmk0YUdJRnhmRjdvVlBVal80djdSTXFLOElqRkNxU0lWV0pSMXhKM25vN2N6X1g3R05ZNlNIT0RIZXNvUkJtSzBBQlhsQnZSZkFSOEZPRE9DcGZibUNfS3laTWo2emYxUUFxV2ltSWlaNHlhVHkyVC1fTmJqczlUSGlNRjEzVTBnZ1psYWZ6eVk1UlhBWWczRGE5dGl6VFRCeHlLR18wRVc5Z0pPbm56V0ktSWxMTUQwMEk?oc=5",
+        "snippet": "Vocal \u00b7 Fri, 04 Dec 2026 20:01:44 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Tiffany Stratton\u2019s Crown Jewel Betrayal Sets Up Chelsea Green Title Match",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXhYREctZjRkM25CaVVSbFVBNEZkRUxNQm5KdC0zRy1yc3Z0TVk4NGczWVB2VmhpNWNhZUh4VXIxc3M3S0ZtUlRaQ2hjeHhtaHdNanBiamY0MXNYTkhzXzdidnRMOXNRc0dlWnVTaGFEbnpHaDA4RnpCd05adU53QnhHM2tfdHFTQ1JqREJqZ0x1SWs40gGaAUFVX3lxTE5qVE9HREhtZ3d6eldGX3JCbW1LWnliQ05fTDhabjcyenVoVk9MelpkWGVKTzE1VmFXeHprZDJsd1lrd25sWHNBaUZxQlJuUXVqN0xxR3VsVWhCVmpYMTFwVnAwOVZzWWVMOXk4Ukxna21tSldUT0JkVS1McVJEdEJ4emhYbmkway00OXFtNFoydFlUbXRnYUxnamc?oc=5",
+        "snippet": "Wrestlezone \u00b7 Sat, 05 Dec 2026 02:20:15 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Spider-Man: Brand New Day Post-Credits Scene Teases Betrayal the MCU Desperately Needs",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlNHV2htTTIyYTMyblFtVGJORnBFcEY1M2swSHN4LS1sVnVyZVlabUZyb1RDSWxXMElsOVFBN2RUcVdTRmxTdUZEdzFCQlotbTdwb0NQc2ZpWk1Sd0VwOG9Md21UdUdZd1hsT256UnBkTlpDNEozYlNsZGVHQnNhaG1ZQVlmZmVjOElKUDRVMzNsWFJDeDZWWlJkdG4yNUZQZkZHR0h3WVRDeEdwNGR3RV9CSDZld9IBuwFBVV95cUxQbVdRQmJQMzcwS2FHb0xkQVBuZmJwQmpLNklWZjc3UnctZGc4c2tHWkNkaWZvR28zcGgzWTFaQ19GcGdiY1V3ZzJqb1RxYklDOVRERVpKZzd3TTNOeGt3T2RGV0tWZ0wzdTNOTk1LNDBvcHFpRlBqNmdrX0tscHZfc3NTWlZjelhkcy14a1M2eVVnUTg4U1o0c2U1eWFrUFdFbUtjS3V0M040R2RWRXRYalY2Q0l6LS04b1ZV?oc=5",
+        "snippet": "SuperHeroHype \u00b7 Fri, 04 Dec 2026 19:03:52 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Andy Burnham Refuses To Betray His Catholic Faith for King Charles, Moves To Change Ancient Law",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODRIWkpSYTFjNGxpZ0JYVW1qeVlBbTJJVzNBMmM4U2xmckNJY2RIVWZWVV9xMEZVNVhaa05zVHg1M1ZQLUo0Z2loQ2JiSm56Nm9MbExQTHg2aDN3Zmo1cnRLaFgweFJDaS1yLWlCSDYzbDdZNmxUdERiTWpLNUJLWWVlU2lkM2t3bmFZR2ZKVVNBSEZXZFlsU2JXQVdxencydEhxN2xGbWdmQlhkeDFQdk5RanQ3OUZrVW1GRkQyUjJtdw?oc=5",
+        "snippet": "The New York Sun \u00b7 Fri, 04 Dec 2026 16:52:01 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Jensen Huang's Jacket Betrayal! Is The Alice Affair Behind His New Look? | Vantage on Firstpost",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNmVVOUxtSlE1SjdrZUJJX0VtRDEwaDRZQzBzcEQ2TmhUZWplUjhvQV9Odjh5d0ExVHBYUjVLalM2aGFwd0I0UGh2NnBIa1c0Uk45WHBiblJJTmdIQmF4N0dqWVI4VzJESE45ZDNrWEFKamFHVTU2bm5UT1JyZGZVdlgwRmQydzJLeElLQmtOaURRNmp2dEhnMEtaSTM0NkhEdjJLWWE5bE1JdHhzMnB5bktzYUFIQTZFUERnUXMxQnFSMzlCbDI4UUlYOGN4LWsx0gHWAUFVX3lxTE01TUVrcDlLMmtjNkd3THVuRHFad3JEV19MeEp6VUZIQ2VBYnk0eTRfc3Qzb1RFcDVDS3VqdE1RQllxTGt4YmlkT0FDLTBCUkVfOU03NkQ3R1FJWTgzRVl4alZ2dUhqNDA5V21SOTBSZTdJQjJIOF9aNnRkODhGNjBqVURUQ2tiWVh6M3YzVTUwUWJjRUExWVVWYjF6bk43MFdnNTNLS21vUTktOTVGRmdvS0RRVkU2bi1RckZrTGM1UDNVWWoyTHptX21GQkRKNnhIM1dMZnc?oc=5",
+        "snippet": "Firstpost \u00b7 Fri, 04 Dec 2026 17:37:34 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Hannah Kobayashi\u2019s sister says \u2018blood does not excuse betrayal\u2019 as she issues statement on documentary",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNkN4N3E0UWdrMGJlZDhzT3l6ZUdEcTI1ajdpdFkzN0QtS1JPZ1dBOUNudzlyQm51SmdpY21YZTR1TzZVNFItQjJDWHdmNWFsbzZaYUxRa2dBc0VLLWNNZi03bElxRzhSS1FMY1ZaaENKbXlvaVhIZnM3VUN4X2ZsM3YzVHFYZ3BYZmZQeTJacmIySE4tSVlMemtoMm5PMGxG?oc=5",
+        "snippet": "LADbible \u00b7 Fri, 04 Dec 2026 16:50:25 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Babri Masjid demolition was betrayal of my Hinduism, says Shashi Tharoor (IANS Exclusive)",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFZiWXI2MEFySlh2aVF5UHl5clBNc0RtV3VaU1VEWGxDMzNwR3N3MzVydHpkU3NqUnlKTUFlaXhBMDBBVDBZcWZuaWlnbGZCdXlZU2VQUnBjNjFvdU51Wk1EaVBGOE9mdGVHYWFYb090aWhlTHVOellfYm84T3V6VjVzVU9sUnpKQXVDLVVpYUg2bFZRVFI1bDJOUHcyRmJOdTVlbUJiRTV0djVpVjdpNEZVeFpCLWQwbE9nS3NKNFQwd1HSAcMBQVVfeXFMTUhWYllyNjBBckpYdmlReVB5eXJQTXNEbVd1WlNVRFhsQzMzcEdzdzM1cnR6ZFNzalJ5Sk1BZWl4QTAwQVQwWXFmbmlpZ2xmQnV5WVNlUFJwYzYxb3VOdVpNRGlQRjhPZnRlR2FhWG9PdGloZUx1TnpZX2JvOE91elY1c1VPbFJ6SkF1Qy1VaWFINmxWUVRSNWwyTlB3MkZiTnU1ZW1CYkU1dHY1aVY3aTRGVXhaQi1kMGxPZ0tzSjRUMHdR?oc=5",
+        "snippet": "Social News XYZ \u00b7 Fri, 04 Dec 2026 20:34:10 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Future 007\u2019s very public heartbreak after girlfriend\u2019s shock betrayal with married director",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbXRQNWppRzJ0VDlWTVZNT0pjNnZYMFh5ZDY4dUlkZzlBMnQyaE9fU0lNenFLVHNVQlpPdGNiRTQyWEFVNWVyZkV6T0NCZ0F6MUluVUFIN2lnS3JWM1ZjSVNVaFdjdWNreTdsRl9LUV9VMlFINDJRQ2VFazVpMXQ0WjhsTnRMZEZ1YlN4Nk13aTg5Z0I0cVJ0ODlTOXVtMFd4QzNyTE9tZWszUExEMGdhdTdENU5fYTN4N08yc055RHNuLTQtTE1uZ2I5dUo?oc=5",
+        "snippet": "Closer \u00b7 Fri, 04 Dec 2026 16:00:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Major TNA Group Dissolves on Dec 3 iMPACT After Shocking Betrayal",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZlJZUDhlb2M3Q0NTNWhkRWwyTzliVWRkMVlmU19qLW9XSnFnMVBsaXBMVzZRSElIRHdmdVZ3bkVCaDUwdG9mLWpUV0JxNjRxVm9CQktOTEdOcFRMSG5DQ2JwNVYzMUl0MGNBQXkyenFTSXVwS2toZl9LYXV2XzVUdzNxQ2Zvekl4bHBjUGlZZV_SAZYBQVVfeXFMT0pkaFZsQ095eHJCSWtMTV9SQnhDNjEyVWN5V1JqLTBkTVFuUHJRSEZhc3FjeS1DUG1EbVlGT3JCZFBwc0JuSmxnbk9TNjNpalR4NDNpSmdjcGlCcnM4blBKNVU3Yi16RU5DYy1LRERYaF8zajdLRXZoR21iXzZEWU1EdnktV0ctNjA1dDdJa3l1blBldGRn?oc=5",
+        "snippet": "Wrestlezone \u00b7 Fri, 04 Dec 2026 16:34:33 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "\u201cWorthy of Hands Being Thrown\u201d: Fired FOX Host Says Troy Aikman Was Right to Feel Betrayed by Joe Buck",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVHgxQ2dleTZnSS1rbEp1SFV5YnJncVZhMWUxYVktcUFUR1E3WmRjbmFPLTVsUUxFclMtelZ4dmVISFFQemRmMFdZOGl3cTVYZHVGNjkyMDRCelZzWnlwWUxGZExvcWNkMmpaSHMwWmtCNHRVc3Bwd3N4WFpYMG5scHdaV1N4QjU3aXpZSXB3aG9Od09FclBaNzNlOEduci1saHR2cnRmZWw0V1BYZjliZlI3X2NWRUpySUg4SllZcXBXT01hdE9iVFdNVDVUNHgwc2h5NFJKclhxcUpVS3hRWGVDems?oc=5",
+        "snippet": "EssentiallySports \u00b7 Fri, 04 Dec 2026 16:56:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "The endless cycle of hope and betrayal",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3RYV3ZRTHVHT0pxMmR1QTluN3ZOM09LLWt1YWg5MHBKbmxmT2lYZnBIa3J0WHlzbU5YZGJaa1lTNmhhelNEZUM0ZTAyd0YxLU5RN3pDR1pBeVNZMnc2YnRXM3J4M3NOQUlWQmkzSFU4eWkxTk5lakxnQnVqekRIZlpBWHBJUQ?oc=5",
+        "snippet": "Good Morning Kashmir \u00b7 Fri, 04 Dec 2026 16:07:56 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "12 12 12 Season 1 Episode 5 Review: Death, Betrayal, and a Drill Named Esmerelda",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ0FabGtVSTNQVXRxNnN4VGFtNURaeVZfM29yUC04OXFWdDNGZDlpMmNvRHZsejVEZkgzbFQ1TU5VdG1BSUNMSHRiRTN3THFoT1FqMlh1YmVIWEtMZ3N2elpVVHJ0OEdkZ2FoNXJEdWdsdHdDTTc1N2d2aERJSHI0czBiNVZuSEdzM1FEOXhoMFl2YW15cHJtWTU0aWNXdDduRUZzdg?oc=5",
+        "snippet": "TV Fanatic \u00b7 Fri, 04 Dec 2026 08:12:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "2027: Arewa Group Fires Back at Kwankwaso Over Betrayal Claims Against Gov. Abba",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1JUTWNtRGg0NzFlYkdNUjF6dkFKTVFVR1JNdFlBR1k0Q3FBZnJ0YjV6VlVoMHd1T2tsTzFmV3FSSXFqLVY2VjhOR3BFdzVYa1R0eFdQNU1xMDVVT2NxM0lNaEdZSG5tWTBJMWRCR0NLaFluUld4Tmk1MHkyMVlhdjZydmpBS1k1QWRhZzFfamFQYVNHVFEtMURCLThzd3doWDQ5czRNclZyRHczNkQ1QkMxSU5LQQ?oc=5",
+        "snippet": "the authority news \u00b7 Fri, 04 Dec 2026 20:18:55 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "We will take firm action against Kirti Azad for his betrayal on delimitation bill: TMC chief Mamata Banerjee",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaWRaR0JZOTNDcFBudWRja19jX0ZKbFg4VlZTYk9KOUdVSGM2dDJoR2IxUV9ZUUsyZGtZczhlMzhOQ3dWOV9aSEpHazAxc3c1aXNoZC1Sd3RhT0h1Y2VJcnFocFB2SGZTbG1CTkF3NDVyXzFBdHBmMG5TM2lxMVFDZFprWnN2MkV1RGxXYlBaNEQyZUIxVU14Y25lNFhzZkVqVTZNNVREZGR6R3ZmUzZxSDAyX0FRYmsyeFc3ZGxVREYxU09PWGNYT1h1d2V2VlI4RkpmdFBvc1dCVklOLUhrXzA1TXg?oc=5",
+        "snippet": "www.thesamaja.com \u00b7 Fri, 04 Dec 2026 17:01:37 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Carlos Sainz Banned From Joining One F1 Team 'For Life' After Previous 'Betrayal'",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmUwWktMdzJ0c1FmMTFRSndLRFhqNVdUdjZZQzBGeFF0eE4wT1VacHJ0dGI0a2JabWVpX185dzBfMnRlWHBNMUZHR2d4Q1EyUS1CNTlZRHZadEt3bjg5VThmeFFzN1hueWN6VG9yZjRQNzlodkFhdE1DaE1GaFZkcS1ERHBGUERSTGFpNWdhNDZHU0k?oc=5",
+        "snippet": "GiveMeSport \u00b7 Fri, 04 Dec 2026 12:45:25 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Tamil Nadu: Dayanidhi Maran Accuses Rahul Gandhi of \u2018Betraying\u2019 DMK Over Vijay\u2019s Swearing-In",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVzRJcEw3STNGLTV5amJwN1ZqQ19hbzdyXzc0dUUzLXhOVmFFc1dtS2ZIUGVVZDQyWFJURWFoNmxEN0txQlF0dDFvTWotUFgxUkRsMEYtQjlYNFNBYXNidTdxQmg2NkkwbVlVN1lsdGhYUGdHNzZ2dU9WZkxHbk5KQ0YtRnFINlN6VkYzbXV3amk0NW01dFhPN0hReUJQc3FWeWtLa3htWmMwODRDWS1KSW40WXZIdV9ZSlRPVEhMbkw2Qjk0OEhNdlZhSmtxcnFDNGtj0gHYAUFVX3lxTE1TR1JyS0lXSHpxUE51c2RLcjF2QV9JbU9sNld0Qy1DM2J0VzhRQndvOHc0X3doYXNQUWhBbS1HVkNCRW9EaW85RFNsSDR0UmZHaklDWkJQdEdDbWU3MTAzQ01sbE9SazlGVUZsalZDSXZqY0Fzc1A4T1lXemxmb1pxWVk1ZTlfUHVlNVJjWDlRajNRMEFXWWtQdGsyYXlNQ2xteWRGdm1fT2JDR1RfbVlZUDZFelhoWDJLS1A4SjlLcFBIZkc0ZWZ5d1VSVGtqUzFET0xUcFp5TA?oc=5",
+        "snippet": "ETV Bharat \u00b7 Fri, 04 Dec 2026 14:48:33 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "David Jason recalls ex-pal's betrayal after two school boys abused in actor's home in 1991",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmpKaVladVRuZVpZcFRJeTRHanBmY21xN3FwNjFBdWFTaHNkNEViSTZSS19FVTFSNmxOQ2J2NUFGNmFwUW84ZTI0NXZCZDVxam85aVZsN21FM3JMbWU0OTltcWFaVXB2aGtIT3MzUlZmYXFjd3NaMlp2enZDSXZYWG5VS0tfT0XSAYwBQVVfeXFMUEExeENzam1rckh2Q3Z2cVJibjdwQzBYLTdFQkFtVjAzdjhHVUNZblM2Rm9xUlAxLXZBVHBZYWNiSmN4Q1M2Z0ZnX2gxOWZaNHRRbTg5REJWMUNKclVJNTktdlB3MWJ4WWtnM1N2Z0E0TlJoMVhORm5oLXAzd2c2QkNKN0s4bHFEUWM1ckk?oc=5",
+        "snippet": "The Mirror \u00b7 Fri, 04 Dec 2026 14:08:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Mamata Banerjee vows action against TMC\u2019s Kirti Azad for \u2018betrayal\u2019 on delimitation bill | India News",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcU11NHR3cFg5Zmt2UldiWG9KekVmZ2VheTNLTG5DUU5seGsyOVFfMVk5NTJTQVQ3UkFXU3F3amFtYWtjT2FfSzFVWWRtUzFmdGduVzM0WEFXMEk0Z0djei1hQWFBTF93MnZsQTJzQ3RsRzBnRTFyaGlhazdBWjVhMkpMMGtGT0hlTkJJSmV3aUlzSVlUakNPTmtLZmprQk1GalljUmdLWnR1WVpmVFJPdHZIcTh1aGVjVXF2cExWY1lYeG90RmdpZ1NvcFUxclI1S2FsY21oZHBaQW1tT3hEMHRQNHZoeEJQMDA5S0xWMzQ0cXFJ0gH6AUFVX3lxTFB4VHN2V3NIQUZqMWxyMWptcVNhODMwRlNKbWNKR003OGwwUWQtN3dXOWVIZ3N4SDY4RWlucVlzSk5uejlMTGIxNktRN2dfd3lvVUhRM2NNM3BNQmZvY1E1cVdRLWx6Rkg2Q1lwbHlpelFEN0o1MWxPSjVhYXhKajlXOG9JaEo2dkFEZlNhRXdQYUNhZ1VEU1FDSmdXYk5RbnNPcDd5M1E1YTktNG1CaEdUeGQ4RXJ1MVplNzBFRUhEX25FZFFUX3NDZlUyWDAzTFBOQlpQelpkN0hlN05ZRlpRN0lMZHF5SDR6SnNEUzN3UFRoQnhmZkxPdnc?oc=5",
+        "snippet": "Hindustan Times \u00b7 Fri, 04 Dec 2026 11:46:31 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "General Hospital Recap December 4: Michael\u2019s Brutal Ultimatum, Lucy\u2019s Betrayal & Josslyn\u2019s Power Play",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR1dqSE1ldkVOd2hkVUs2S1JxdnVqcEQ3SUtKa0dfQlBacURXT21FVEl4dnc0MjVYY3ZCcUpiZk41RXM0RjRkRVNLeU1YbUtVV1Y1V0Z5ai1RVDZMekdILVZXZWVvOHZldnN3VGRYNkxtYlZraEE2dWdOeW40ZXVPUE1OeEttR05NOUdaa092a2E4dFdUMFZ2dl92RFNUcFFLZlFuR05tNXBEQVVIR1QxV3I2SVl6SFNQRE1tdUJOWlFBRlh2UEFFYmxoaGpQUnRNT1R6aFZpOGpfT21jcDZ2eTVR0gHiAUFVX3lxTE1HV2pITWV2RU53aGRVSzZLUnF2dWpwRDdJS0prR19CUFpxRFdPbUVUSXh2dzQyNVhjdkJxSmJmTjVFczRGNGRFU0t5TVhtS1VXVjVXRnlqLVFUNkx6R0gtVldlZW84dmV2c3dUZFg2TG1iVmtoQTZ1Z055bjRldU9QTU54S21HTk05R1prT3ZrYTh0V1QwVnZ2X3ZEU1RwUUtmUW5HTm01cERBVUhHVDFXcjZJWXpIU1BETW11Qk5aUUFGWHZQQUVibGhoalBSdE1PVHpoVmk4al9PbWNwNnZ5NVE?oc=5",
+        "snippet": "Celebrating The Soaps \u00b7 Fri, 04 Dec 2026 23:30:08 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "I apologise to people of Bengal; they voted for us, but 20 MPs betrayed their trust: Mamata on passage of delimitation bill",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY3NTTmU1S1FVZVpqSnN4aWFoSW9QWGhKNHVqdnRNdEYyelo2ODFHaXN1NlU0NGxQNGhYdnNiX0sxUGpNd1NEOEExRTFoSUJtc3JzM0FCNDdpdGhZdmZQS183OEtMMGFXRHlKbjdYT3BrOGxZRV9PX0ljbjlvYVA0MjhncXZkNEUwWHFpUl9CUWVQVTZjN0JJbzVpYl9vRkdZT05hSVZpaWtsRnloZGczalZIeUlqZ2NSMU9EZTg0TkhuZmw0b19FSVJqazRveVdOZFh0eldQYTlacFNoVWd5aXFTSWREMXRlTnBRWWZkNThfRlgwNmc?oc=5",
+        "snippet": "www.thesamaja.com \u00b7 Fri, 04 Dec 2026 17:01:43 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "'Lalu-Rabri's Hearts Are Weeping': Mamata Banerjee's 'Betrayer' Jibe At Misa Bharti Over Delimitation Bill",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdVA1Y3RXakY1QkROLVVZRnBCXzJsTVJnLVNTY1BXQ1l2ckFLM2M4MWhrTDhjalZHV29kdlhtWXhpbGJRNnZYV3o4QU1qMWwyMU1aSjFKem9XRk1JUnZkeVFwOWpyamd4ZXpDdC1xeWJWZ29XR2FPLU4xWW5maldwRmtrem5VTE9qZ2ZsSDhpekl3bEtQUmhYbVFURFpxMGtTSDFHaHVfQmZSdi1JOW9WSDZHQThIeDlPQlVXNGZuOER4WFNROFZMVWlNVW9TcDNsMFc0eFNCMEtoWjFMZktWeklYSE9YSlXSAewBQVVfeXFMUFo0TjRvd2hxeWJUeXdwS0k1ZGQ3ZnVEZHNXUUxJQnNXSnpuMnpjWUl6NkpLdHdzeWNORzJtNW9Qai1PWlkzbnVIYlFYR3FUU1Y3T280Q0lYbmdvNlU2OXBTeXFPakJzTE50X21yYmRFZDFxakgwcVhWbVlJaEs4UUhHUmtFNHdPN1JwSEhtalpUdmdXQ1g2blBCdm1UalNNTDhpZHZYUzFhemx3X0o4U2wtZHRoLUxSb082Zk1rNjI2THpITDhLSmxESFUtNEhwcHcxcmdmNm9JcjAyU2xrbklidnQ4bEx1SkRia1k?oc=5",
+        "snippet": "Times Now \u00b7 Fri, 04 Dec 2026 15:48:51 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "B&B Spoilers Friday, December 4: Li Uncovers Betrayal, Taylor Goes Berserk & Dylan\u2019s Bold Move",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRThWdDhZazZPcHlwdlhyeE9vbHUxMjNtckk1LXVKM2E3YmZ0WkoyTjJ4Tml1TGJZMUROdDNDaGpGSmQtSEloUmMxMEpSVUFtZnJGNFVhTmh4OG1BWDdXTUs2Mm5jcmZpVXBnZHFEam1Gc3ZFblVSLVpEeGJxWVFJTVFaTDJtNXNLN1JqejBCckZJVC1Cbkl2dW5NQWZETWdWNW9oczVDeWJocHVsZmY4TnFZVGdWUl9hUTVDOGlyONIBxAFBVV95cUxQZkNDY25qdldVcHdOYmlIUHhNQnE0OGMwTGVpbU9Fb2VMblRvR284SF9sbkQwN0ZFclJ6RzI1UE9kdXJvR2Q2TEpzTDJuNC1kd3NGVTZ5YUhYaW5LVVRIV2JNNElTbklGQ3FFelI1Y1lmbDdIeTM4ajhVYVhYWU9YczlzR2FLSVJZWG04VEtybkFBZENEMGhqQUYyM1NSV3JxNEZFb2FlTExEaGdHSHpKTFI3bWxjbjJWR2pma05pUFVwbUty?oc=5",
+        "snippet": "Soap Opera Spy \u00b7 Fri, 04 Dec 2026 14:30:42 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Prison officer's secret X-rated romance with inmate exposed",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBYN2NhVnVZTWlhNkxVUmJTaXlCZ05aOGVuT1gyYmJSZDdjb3RfYi0zTGlLMUcwNVZTTVQzTk4wWjJzU2g1Ty0yTUhZOEtONnktMkxZOW44X1dkOWdoc3hzTkl0UzRKRDEwdUZ1Wk9sMnBtQ3ZfbENYRjd5ZGl2VFpSWm9SN2FnSWEtNkpfYTZiS3pMRm5jQ1hB?oc=5",
+        "snippet": "Irish Mirror \u00b7 Fri, 04 Dec 2026 14:36:28 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Betrayed The Country: Mamata Banerjee Targets Kirti Azad, Misa Bharti Over Delimitation Bill Vote",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWFNJdXV0LVlkeXlzUmR4MGZxVlh2RjlTc3hWLU5VaThnTTNvV3ZsZ09aZDhoNjZkVjh3SXhjbFVNaDRnZUtqb25EUUdwUERBaFJxTDVHUHc5R0NKTkp3Q3ZJUFlUdEtBRFlXRVdRdEE4LWR4OGQxZ0oxeS03NGFPcU9PNmtwRlRtU3F2dERfSzNYN2YydGl5NWo0MXdCRXpaNGpqT0dRQTVHRHdQZVlxREF0NXpRaFh4YzZIbjRWaUw0d0NFNEJtQjY1YmExTXVJOG1abHFR0gHbAUFVX3lxTE05UmViVFppLVZJOEhEdS1adXl2SDNRXzF0ck9HaVBYcWItZGJNYlY0ZHc4b2pWb1ljQnVHZllTR3pVdFVVVzJNU09DaWlqQnBzS1IxMFBkM2V2dmJWcEVhc09GRGFBbEotMGZDMHhWdEtZX3hYMEZiX0ZDWEZYb2VZcldKeWRjcG51QjkzSl95V3BIa2s2OHFCNDQ3U25MUW5WNXpjX282VGtHdEd2RElCcFQzWDgzYTR5Y0hieG8td0pwOHNWbjVab1cyMV8ySUpoTmZBRWdMV3RjMA?oc=5",
+        "snippet": "ABP Live English \u00b7 Fri, 04 Dec 2026 13:08:38 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "'Betrayed the people': Mamata apologises to Bengal voters, calls cross-voting by TMC MPs a betrayal",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkp2bGU3al9YQlFEWDQzczgycUdvZ05VSFBnaTNITFM1eUpVY0hZemgzYmpwT19xckd2aHpzeVFxaHdfWk5FUnIteXV4NDkyeVJqeklVT1phOHZJNnMyZmQ3cmhXdWhlS2JxNjltNnc0TXhwVUpsOEliT1U0S2NMUC1PMHNGNjNtOE9IazdXNXlQM041cERpMlAxU2lSVy0wdExjbmJxT3ppM28xOEctVWZtSXbSAboBQVVfeXFMTXFCeV81M2Q1Mk12SnRzcXpqaWpyYVV4clNlQXZQa3dhbVd6TzU1SmpJenpORzZNMzlSclM4T1FFZU1YbjhEZUs1eGJYRE1UdmZtQmVYcVZhWUoySjY4ejFlcE5zXzRUWHNEblRDYnNUV0g2WEtXTlpNZW45ZlhGNkZJRS1Qb3hLVFVtcjBJLWhXZWI5d0ROVS1PdUlremxXSTMwRFB6MW40bGo3RUd6YjY0UDNISHI0aW9B?oc=5",
+        "snippet": "Mathrubhumi English \u00b7 Fri, 04 Dec 2026 14:35:04 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Stalin hits back at Rahul Gandhi over Delimitation Bill, accuses congress of betraying the South",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV282SG5nb091M2ZfdVM0SXZEblZ5OTlPY3AwN1RZV1V5STNtU2RVOFJWdW9fZmtkLVJRSHVOSnpVMFpJSnAtRGNuSVgzeUxsNkN3NGtxNXdZY01ZeS1jMC1DcEswOTdjN0M2MnBnT2QwSlBOVWZKaGdZd0RKYzZKb1ByajF2MnVtNjJDektVelRFMG5ldVkxUUZMZXBrLUNnU2hPY3gwVzIxaWdyR2x4aVRUb1lpZnAyZVd1Nk9PRGZuMldERDRjNm9ickdLdXNyWXB30gHYAUFVX3lxTE5ydUh5dFR4aU83cXl5bXVxeG14cFBpUzNvVmwyaTdNWlg5cWZNR2VwRWF6WVRaZ0lfdXZUUHpjLUFuaVJidTg2M0ZxSkU5b1hHY2pnaWYxeDAydFIxRlFOYWpVOVpDQWRVWWNiTlllR2hhZHNzYXFEaWwxMkdFMmNwWVc4MDNtbEVsQmJaLXJyTndlQjJVTHVha1lVM3M1Ty1xY0FlRW9SaUJMMVVqMkRURjkzc0ZQcHhudEdQS0RKNXJxT2s2dGxhN1E1Y1NpeW9KUlpsOVo2YQ?oc=5",
+        "snippet": "Madhyamam \u00b7 Fri, 04 Dec 2026 07:25:37 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Rs 5,000 crore Gruha Lakshmi dues: Congress exposed over Rs 2,000 promise as Ashoka slams govt of betraying women",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNVdGZF81YkZWd00tWjB2R0Z6NG0tc2ZnVFdEX2JtYXVRSTlKbDNzWWplZnJCOWk4LW8zUl9JRHhDNkdTS3M5S2VrUVNIXzEyX2pJb2JlQ3FXYU54ZjNPZTlMY3AzS2pGTXBLdGZhb3dTb05uRXk5YWpwZktjaFF3czFNbFgtX1p1cVVzUzJHY0NwV1FnY3JER3Y0TzQtMHJwTE9RaEliVGlrQW9JQlVWbmdRQTdQQk9fanEzOHp0ZVQ5c3o4X1RJMkxReTVBUk0zYXkzWnhOSUhSeW0zWVAtSjBGX0dDX3lmWXRmX1NMOUxQRmEtem9mV0tLVmrSAYICQVVfeXFMUEJFQ0tiQXJPOXRyaFFUX0IwVlVSZWtmd3V4aWZ6Z0FFWGRnRUhpSTg5eHBRTk9vUGFXS2N2eXdWMFRlWmRSR1EzaUNSNF9mTXlMaUY1RmtsdzA4ZVF2ZFpTOE9NMFF3WGVLc1ZHZHpTel9GT0Vub21oRzFtZUgwYlFaUkkwejgzN2pIQUNmdlk1dTlOT3VEd2FpSmN5T0ZaRHpVcVRSZkFvNHZsRktMcDhJZFVic3g3Y1hGMHE0cG5kME1VMDl4aVpNZ3ZqdjRoRHBBZTJuZFRTMUphT3dGMTlHM3BQRGNyZXcwYWI2enZJYTQ0dGZxOVYzUWpoUVFfdlJ3?oc=5",
+        "snippet": "Organiser \u00b7 Fri, 04 Dec 2026 15:35:02 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Congress MP Charanjit Channi accuses AAP, SAD of \"betrayal\" over Delimitation Bill",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbFJGbnFlS1R5WkRzT3lMRWVYQVpZbDlYWjVsWDBWUzdweUZuUlV0eHBtamNLZEREenRhaGJ4d29ZTjNkVTFBTHFRRkxzU3VkTkszemJ5WWJMQUlrWnN6RjhBNGJvcDBOaTNzak5LM29VLU9zRmtvR3B0Z3ZSWTgtT0paLVV5T2hxWW1WRUdVSG45cGVuNE1fQkZkU3hVcjdzYXNaNFFDdXlLd0FHYTczUDZmUFdDaWZwSEpScU9B?oc=5",
+        "snippet": "India's News.Net \u00b7 Fri, 04 Dec 2026 05:00:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Rep. Pallone Says Trump\u2019s \u201cReckless Deal With Putin\u201d Was an \u201cOutrageous Betrayal\u201d of Ukraine \u2014 Celebrates Russian Diesel Tankers Being Turned Away From New Jersey",
+        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQQl9GUXR5czRQTEo1NWZyeG90X0loT29odV85eUJPSFJBMHJmb2dXbEpEVTRlMkExTUtjMjVVeWNIQS1hRUpGSWE0Q2Z3czF1WkJrMl9BTFNnY3BZMGlhRFgxd3IxU0NrQXNMS3JLZnh0bEkzdzZkV3BiUXRydEpQSUEtUjNzX0UyZWpCN0ZtWUdqSmpjT0NRNEZtU3J3S0NCc2dic2g1Ym84aFotU0xsUGUwTDkyWGYxVk5Pbm01a1dGaVZsNTlvb3RFQ2tmUHVYd2NMbEJFTkxWOUl0UkJkcnlJOEFra3RxTFNlUkVpb0JYN2s4WlI3eV9La2hnbVpDQ2FmRFRISEN6aWRjcW9mNjBxaHVjbXI5N2JrbzhFU0Rkc1JKek1hN2Fva2xJdUNpR2J0b2dxZmVNc1NOZGVn?oc=5",
+        "snippet": "NewsBreak: Local News & Alerts \u00b7 Fri, 04 Dec 2026 04:59:03 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "\"I have never betrayed him\"/ Iliri is surprised at BBV's house",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3lseEFFTUtZdVloeFYzY3lUdTliVmU4M2pPMkJyRTZKdy1yZ04ySGlYNTh2a2t6RFlvc0piZ3pvOFp4TThxSlVCRV9XczcySUlRSTlWX1NvTlUyV1hxRFV4eXRUS09CZHFBWlZrZFhzQXNxWkliUUViUkVHN3cxYzNnV2ZHc0VTSVhXWGFpWGp2YW9lTTVtVDlWcWRHSzdVb1FCX2RzNENxaURzRk0wSEE1VDVwTGFEQWc?oc=5",
+        "snippet": "Bota Sot \u00b7 Fri, 04 Dec 2026 12:06:21 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "DMK MP accuses Congress and TVK of betrayal on Tamil Nadu delimitation",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLUkzVnhBNnJuSVc4MkF3eVBJMFB0Y0hSTWh2UlRzX1NDU0JWUTZYQ2pxQjBQcDVhdkVtc0RERkVoM2swOWVoYVhOUEdiS1hsMDlzQVFycXRyQW55M05ZWUROMU1RZHpGeTVabFpaZUN3RjM4Mk56d25OU2hXV2syYndNLVFQNDVVTW1VcldkZTJfeF9nUGNSVnhSY3VHZHhOVDBMRVh3?oc=5",
+        "snippet": "The News Mill \u00b7 Fri, 04 Dec 2026 07:53:03 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "INDIA bloc to expel NCP (SP), RJD over delimitation vote 'betrayal'? Top opposition leaders to decide soon, Rahul Gandhi says Congress can't... - News24 India",
+        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNek5BUHB5cHhVQWR6c3dVU09tajRpQlhaSjlzemtOV0NHRUFnQmVLVW01UlpSWmZJRVdZcXlTZFFNNlpVeG0wM09UZk9RcEJCUkFFeUFxSVY4SHBxQ3VscG83ZW5mTHdsSm1maUV6QXB0NVNvWTI5eEVQYzAyOU5DWTBTbC1UcWpqYUxSQkFnZzI3UFprMGdDTXYzTDQ4a3JSa1Zuc1pxRFNWZDI4OFpZUEpFWUdmTDU4dnFQbnlVVUpsd1lpR0o4NUV4NnU3NzBfR1lMT18yYTRVa01VcE1lT0oxb1IyeUtMUHJra01BSzV4UUJlYmFrdlZJb2ZaT2FfN0t3MVVfMTRzNjR4eWpiR0daTTJiemxlM1dSQ3JpaGtEc0REWHfSAaYCQVVfeXFMTXpOQVBweXB4VUFkenN3VVNPbWo0aUJYWko5c3prTldDR0VBZ0JlS1VtNVJaUlpmSUVXWXF5U2RRTTZaVXhtMDNPVGZPUXBCQlJBRXlBcUlWOEhwcUN1bHBvN2VuZkx3bEptZmlFekFwdDVTb1kyOXhFUGMwMjlOQ1kwU2wtVHFqamFMUkJBZ2cyN1BaazBnQ012M0w0OGtyUmtWbnNacURTVmQyODhaWVBKRVlHZkw1OHZxUG55VVVKbHdZaUdKODVFeDZ1NzcwX0dZTE9fMmE0VWtNVXBNZU9KMW9SMnlLTFBya2tNQUs1eFFCZWJha3ZWSW9mWk9hXzdLdzFVXzE0czY0eHlqYkdHWk0yYnpsZTNXUkNyaWhrRHNERFh3?oc=5",
+        "snippet": "News24Online \u00b7 Fri, 04 Dec 2026 17:29:54 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Prison officer betrayed 'very trusted role' after secret relationship with inmate",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGFrVUZzQ3ZzMjQ0b3NSQURCV1gwc1U2eE1sMWEzQ2owQktDdGsxMXlZTGdEZEhIOXd6blZPYU1wZ0s4YjN1M0ltOG9GNVJCY0NiZTh3SVkxUm5YeERaSk9ibDJKZ0pmYmd6b1NQcVBkRlI0bjRkWGkwRmR6LUVNS3owNmVUR3lRd0N5eXdGSkY4ZEw4VEtZ0gGcAUFVX3lxTFBNR215QW1KZHFCdFVVY1NHRHY3WUphVXNMVWlsWlduZENMS3JGOFdSQk9PY0twTkpSQk4wU2pUOTJWbVNUekpwTFpuX0NlTkd1NGp2XzNvRXZtUXo1TnBCWkZyTG5abXNSNkw2Q05KcmRFWHFxMVdFOEVpMUs5bVhKMnRxN2xKaXg5a0dRbldVQjUwQXJkeFA2NlVEVQ?oc=5",
+        "snippet": "Liverpool Echo \u00b7 Fri, 04 Dec 2026 14:43:43 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Mamata Banerjee Vows Action Against TMC MP Kirti Azad Over For 'Betrayal' On Delimitation Bill; Stands Firm With INDIA Bloc",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS1hROUI0ZTNaT1k4UUk3Sk80bXlZNUFhZzNlU0hWV0Mtenl4WkUwV2FoNXNCeEJDR09neUpMZUdZb3pwYXJQSHE5clg3ZmpJNmN3bjNkdndMZmJrTHMybmtwclRoS1ZmcmUwWDgzdkdIbnhRUk9QR1hLc3BMbWtwY2ZGLWtIS2dwN0JsWWZKVWNlY0htQ2g4TE9hWUtmcnBxeGZ2M2pZOHByZ3ZyTWJvdHpQc0dMWG5nQTdLZVNNUWsxVEFKVHEyU0ZxQ3NHdFh5VEt2Nzkxc3ZqdnRybDlMMWd5U3p2OFN2TUFKbFJWRFhKRGRpNWxGVTBlX2bSAYMCQVVfeXFMTlFuRTJwM0xveE9Nc1hHcEVmbjlMSG9zWlF6TzVtWWFzS2I4NE94RlY2bkFpUDcwRm5FazhiWWZPOU8xMlRBRnNKNzRMVk42b0ZiT0NUUXBoNDR4UzBoN0tvRmVoY2RqNlR2M0xlemszaHhHTEM1OF9hYjMwel93anROazA1WS1Dd0pEYV9wbnFWSTRCTkxpYTJsZTM4dmk3WWdZbnZWWHZHT1BhcUptMmdHMnlBbFRRaFhIejI2Z2pqYW5NSGh4OGZsRTdvbmpTS3ZjUFhuSHk0QUtXMG5IbEswckJIYXFWanVfdnp4S0Z5U3NhbV9UNUItRmQ2SVRERElNUQ?oc=5",
+        "snippet": "The Daily Jagran \u00b7 Fri, 04 Dec 2026 14:00:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Trust Betrayed: The Fake Carabiniere Scam in Raviscanina",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSlVsc2UzQmVTOWdueXhwY2IyeGVJaHVwSDhOZnRYVHBnZUtPcnlhRzFVRTFhb3hWRHYwWWVLSkp2NERub2JjQXg0MVVXdXJVdmJFOVdNTW5uLUtScE1XZ01lTDdZeUdUS3dLcml5eDY2N08tMVJxSnlkekljR2hMN2N3dVN2TWItRmpaWXlSeWl5RlhFMkw4Y24yVGLSAaIBQVVfeXFMTW15b3BCbS1IdFJUQllveFp2TmhmV1pCQzI4TUxSaEo2MG42VlA5dmZCVzBNQWhyUGdjTnRZNzd2elp6R1lOTXhiendrWVRSSTNiS1A3d0F5MnVaRUVSQ2I1OXNib3lTWWtja0JydGI2RlBvVzg3U2FYU3VOaGlMamdVRFh5MUQ4Y0tHY1pMbnYwampjRzNHUWtGcm5RMlV0bzZB?oc=5",
+        "snippet": "Il Mattino \u00b7 Fri, 04 Dec 2026 10:46:58 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Bhai Virendra Says RJD MPs Betrayed Party; Prashant Kishor Questions Leadership\u2019s Role In Cross-Voting",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONkdLY0EyS2hLWFBhbFFYWENNX2M0RXY4eDRzNmRzMWhmZ1pnTkhDVkpQc0U0aG5hRWhHOFFFekM0STlxNTdrcXhwMy1uUmVJN0hKSWJGajJQWkFnY0o5NnpEVkRXMTdVWWhDMllUVE9KSk1CeFhXaUk1ZTRNbkxraE5CbjNlYVRmYi0yb1lJZkRVektNUXYyQ0NoNkFUcXQza25QSjBxd1h2am1CRDJGZkZRODJZMXJxN2M3a3VTT0FUZUo0dmc2anRpdmJocUVJ?oc=5",
+        "snippet": "Ommcom News \u00b7 Fri, 04 Dec 2026 13:06:55 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "'Congress Betrayed Tamil Nadu': Dayanidhi Maran Attacks Rahul Gandhi Over Delimitation Row",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTdkaE13ODNwa2I3aGtmM1ZtQXBRUVhPaklUQWtWc05wNGZOZDVxZVcyWWRVaTUxZ0pPVXlOQS0ycjlzc1pEUlJRS1lDbWltZG4wVGl6SEF1RVp6ZFdIWUo0ZTQxTjNYWVlQZm1IWnJVZmRFMkQ3ZTMwbDgyOWk3RDV2bTZtY0FMd0tjcWktc0JkZlVOcXhld2RaTlRSdlpHaUdJalAtZ0RXaE3SAbABQVVfeXFMTUlxS3NMMDNrOWNhUjQ4MXVWQ0wtYWpaejRHd0JpaWdacWUzSFBRamVlclZMTkdWSTAtWFZTMlZhallweTE3TGJ1dkFYV1duY3FFa2hjcFBUQkJxWXdKaEktUHlSUkxFaFEyd1oyR2p5ZnlfdTRaOEp6MHhaQjFzNkMzSjdpTTd2QzRQd2QwSGRDbEpXa2VtNVVyS3VFcWJsOHk2Nk0zVUpQM2xMaTdXcHI?oc=5",
+        "snippet": "Dynamite News \u00b7 Fri, 04 Dec 2026 09:07:37 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Andy Burnham \u2018losing his nerve\u2019 over Brexit betrayal bid as PM considers embarrassing U-turn",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGdONHVyS1JNdVBjUUE1OWZMYlFmMTdJRGZHU0RFV0tDeV90NUdDQ09iX2FHZFktRmVGQkh1cDBLLUpXeEJnLWxiRjdNQi1wZUtpUDV2UDFld3JlWFR4R2MwVlV6VGRraUR2NkExMmFQRmhWQzZTWWJRN0tmdzg1SW4yTjl0TWZXdTA0SS15ck9TcFdxTm5XWk4xZ1BZX1lLRFJCbE1pNF9MbHdpTkN2V2lrTQ?oc=5",
+        "snippet": "GB News \u00b7 Fri, 04 Dec 2026 08:28:54 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Mamata Banerjee Apologises To Bengal Voters Over TMC MPs Betrayal On Delimitation Bill",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmY5RnpmUDRMNy0yZ2MxX0lIUHdtdnhKZ0ZWMEdqQ0w2Y1RnZGUzQS1oUEcxT2xtbVBmNEZnYURBSDJuZFktazVKalVaOFh6QnRQM1VfM2cwMzRYM1dnYWM2OGxiYzdyWTQ4bTVKWkFmWHFvd0R5dHZvM2syVDVHRVpGVVV5SHNkSHhIYnB3RTZFVExFbF9xT3cxZC1vUVNlQlBvSU5neUJyYlFsSm02Qk1sTkVLN1d3LW5IbkhfaFRsQdIBxwFBVV95cUxPVnF5ZWpGREZhTWo5V2ZYWl9PYVJDYUtpM1VpTWc4emhIUXNoNkRKcE9KSDRJR1N5SE1ud3ZCeVZibERMMUoxeXFvZy1DN3NWSkhkYXVRNDdXM3dqbURJdzd6S3ozXzNISUEzR0FLOEdLeHhiMjNvakpMcDF6OUU5VTd0YVBsN0k1dWt6S1ZBRHpWNnQ0bzlkQ0NwaXB6M0twREkwTDQxcjE3dFh3XzZhUGU5NlJEcjV6anFKdzJfX0U1STFiaVRv?oc=5",
+        "snippet": "Free Press Journal \u00b7 Fri, 04 Dec 2026 15:27:36 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "KTR Slams Congress Over Delimitation Betrayal of Southern Interests",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObHZXSlVveTNBUUl5b3czc1F0dVd6UG42TWk0WndReVVlZTRKenV2MzBYcWVMcEdRVzN6WjAwaEIwY0FzMmtxc0h1dFRldVh1Y3JSVGpMLXNtLURWX3JDMlJCZGJrM2pRTk5MRUwxWEdaWW1UTkVNOG81dC1OMVBibzRVUE5UQm5WZDdJZ1A5aHA5S3dmU2JVXzcxU0lveDhKOVgxM2l4MFBOZjdSZHNtV0FYdXk3WjhaYjNNdGFFVTlVN2p30gHKAUFVX3lxTE9KTnNHa0taa0lqNFAwWGwtSW5sQkMxcU5lclNsVFh2UDhLZEFJQmMwTWYzSHJJQjJ6bTg4STNyd3pSLXhfcGQ5UnBpSHVicXpFN19UOC1QOUNIUW93OU5ULW93bW1HVm9JOVlpUmVBaHlSOUE5dzZnZVMxWkN5T3ZaalRmZmlwa1lsVnF5UTJpODdfdnVZZE41VkRPQm9EMnhlRE4wTFJIRGlTbkl6YzJGSTRHQXluUXJzQTJfTU5sM1pZY0d2VVNCSlE?oc=5",
+        "snippet": "Asianet Newsable \u00b7 Fri, 04 Dec 2026 08:00:10 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "MK Stalin Accuses Rahul Gandhi-Led Congress of Betrayal, Deepens INDIA Bloc Rift",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZEdfNFIyTC12MExBX25rWkxyTjlFa2xaMm5XU0VTcjJkZGE4TWR4Ry1MM25yTmdZTUowWHd1NW5ENU5ta292YV85WERsc1VMTFJxaWlyUXd4RURaajkyRmx5c3p6bksyS08xLVc1SHVudE5mQ2ctWnlZY3c3YTFrUnkyOVRLYm5adklkSGtWRVRXaFZfRXdlWlJmRHk1NWtjVkJxeUViM3FYM3NxdnBxQ0NJc0V2WWVTSDBTOGFFNnFoaVd1YmhmSw?oc=5",
+        "snippet": "Dainik Jagran MP CG \u00b7 Fri, 04 Dec 2026 07:52:46 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "AAP Leader Saurabh Bharadwaj Accuses Congress of Betraying INDIA Bloc",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLW5EaVk0R3Z1TW5MLVR1eEJhaG5US0YwZHFkT0lHb2RkbWwzU0V1MTZfQ1dSOGJjbXVhTVNzUExONTRVbnY5UzluVWN1VjVnbFJtTFJHdlRrR3ZyS0VUelBWWExTSGhVeDd1SHdZdkloMEpKZ3JYeWhCRkRlNWQtb09OaERyR0oyb2gtODYwTlhPaG0yOXV6WHBUbUlyczQwdUxOR09nbFhDbG9wTWdnZWVKYTZGcVU0TXRwZks0ZklzWnpISlFn0gHMAUFVX3lxTE42UXdYMEVyZzg2VkFKajBKaUVVQVROME5jTERPdzhMeXRTekcyT3lyV0wweVk5bDM3VnFHVVlZZVQ0MENxMEdPMmZkZ21YclNHZ0lGNUstaW5mTEFuU1ZrSG1aeHRPdy1pLWtONkNfSmdvdTJRZm9YZTdFQlc3Y0ZESEd5SzZTZkRfS3dEeExRYkx6WUVLRkRKaXF0czB3djMtVGEyUVc2SWJuVkdobTRlNE8xd0tra0p6cUExWV9tbmpQeW1nQndRTnRQRQ?oc=5",
+        "snippet": "Asianet Newsable \u00b7 Fri, 04 Dec 2026 07:30:17 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "European Campaign Against the Government: \"Betrayed the People\"",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnY0T1lLc2tpRDVVTnE0dmE2U3NNMDhaUWE3OHowM0tWMTdza0VxekM5SnVkUF9XYzhQRHpjM2JLTVVwb212b044a2FRN0lyTjl0UEpHS04wbUhEOE11U1otWWprYkQwR0RfZjdUNFNpT3Rwb0JtSzF0TFlwNDhQLXZkNEQ3ZnhlTkZvNS12Zw?oc=5",
+        "snippet": "FrihetsNytt \u00b7 Fri, 04 Dec 2026 05:02:24 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Mamata apologises after Delimitation Bill passes: Says Bengal voted for TMC, but 20 MPs betrayed their trust",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaHhXSzVreXJHeGljMGxEZG1ENXpCWUtGTDVWendLNFJOdFVOMk1vdnNCQWFyZy0yc1N1VWpaYkxSYVlDMDAxbGRXVUtlZm5qbzlMbGw0czg3T3ZiNXE4bEYtSi1YRVRWZ1ByMDZaM2p5ZmkyNjJsMV9oOERBVDdUUlYtekJDeXBlYndNVWpxX2Fobkh4Z2h4c2VkblRyWUpUNnFwODB6NVVfMnludmxqSUxXOVRRTGJhNXk4RDFSYjlud0V50gHEAUFVX3lxTE5oeFdLNWt5ckd4aWMwbERkbUQ1ekJZS0ZMNVZ6d0s0Uk50VU4yTW92c0JBYXJnLTJzU3VValpiTFJhWUMwMDFsZFdVS2VmbmpvOUxsbDRzODdPdmI1cThsRi1KLVhFVFZnUHIwNlozanlmaTI2MmwxX2g4REFUN1RSVi16QkN5cGVid01VanFfYWhuSHhnaHhzZWRuVHJZSlQ2cXA4MHo1VV8yeW52bGpJTFc5VFFMYmE1eThEMVJiOW53RXk?oc=5",
+        "snippet": "Bhaskar English \u00b7 Fri, 04 Dec 2026 11:37:51 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "\u2018Eetha\u2019 Ending Explained: Will Shraddha Kapoor Return to the Village That Once Rejected Her? From Vithabai Narayangaonkar\u2019s Betrayal to a Grand Comeback (Spoiler Ahead)",
+        "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQY3c2YWZZZnhZN1AyLVQ0VXpkUUxyeThvSHREYjF1MEJVTVZUb0FDb096RTZjS3NXZzRiQklEWng0SkNKRHpueHBYc0FTQ1Y3SGdKeUJMSTB1MHVHWUJ4SC1IY0c0UHZMOWhDT3d6eTNEdTRNOUlqNTBZR1ZwblUyWV9YU3BXNzh5bFJPN2k4dElTdFBjbEhfVzVRVnFkZThYVFRhTnk1Z1lrNWxtakJoN0ZRVnlPYklRQ3dEU3dWLURtdUM3NU55UFZldFFKR2xwbGhqWnNwQWtfZnJwNW0wLVFUaWhIaHNXVFdTaGZ6dUpTeTc3N2c5MDFoTlZYQzNUenZBMkhvMFRzYUxaVWNDbkl6cXJlUEUtNGpOQS1WODNPZEVZck1WaDhtMVN1RnZ3QzdfdEhXYjlMbGVrblhjR1BmMkpiQmfSAccCQVVfeXFMUGN3NmFmWWZ4WTdQMi1UNFV6ZFFMcnk4b0h0RGIxdTBCVU1WVG9BQ29PekU2Y0tzV2c0YkJJRFp4NEpDSkR6bnhwWHNBU0NWN0hnSnlCTEkwdTB1R1lCeEgtSGNHNFB2TDloQ093enkzRHU0TTlJajUwWUdWcG5VMllfWFNwVzc4eWxSTzdpOHRJU3RQY2xIX1c1UVZxZGU4WFRUYU55NWdZazVsbWpCaDdGUVZ5T2JJUUN3RFN3Vi1EbXVDNzVOeVBWZXRRSkdscGxoalpzcEFrX2ZycDVtMC1RVGloSGhzV1RXU2hmenVKU3k3NzdnOTAxaE5WWEMzVHp2QTJIbzBUc2FMWlVjQ25JenFyZVBFLTRqTkEtVjgzT2RFWXJNVmg4bTFTdUZ2d0M3X3RIV2I5TGxla25YY0dQZjJKYkJn?oc=5",
+        "snippet": "Bombay Times \u00b7 Fri, 04 Dec 2026 09:31:38 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Vasudha 4th December 2026 Written Update: Ranveer\u2019s Shocking Betrayal Revealed",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdjF5SllVY0wybzliRDhaRndZTk1aU3ZkRWpyRmdLNnV3QjVfWUVsN3NCM2xmSWdnbkhSNEhRZGJPai1MbnlfcjIzOTAyMkExLUxrT3BKcnpmNURfREhiempSZnh1WUdtQnp2WEZCekZoalRYOU5aUjJyWUZQck5DMzRWZkRnNmZVWkg1YWcya1I0MVo1ZUQzRkNLU3NVTkFCQmRtNi12S3NBUjVTei1uUlNIYw?oc=5",
+        "snippet": "TellyReviews \u00b7 Fri, 04 Dec 2026 18:22:22 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Tum Se Tum Tak Upcoming 5th December 2026 Written Update: Meera Plots A Huge Betrayal!",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGtZQW16Ym4yQktiRFlNTlRHbERXVmFFaXRwWTZSRExzWVFTTzhMb0Rtc29PNkxPUU9ieWt3T1ozQ0hWX3pDcFNiWHBWZ3BfMnNUekhiQUlRS01lZERxQkdkZUdzN0xNNVZpNWhHVDhPMnpqQWRRMDlTNGxlSnlzYWQxdE5aOG50Uzl5bVNxZHhnUk03NmRlV3dNaHZtc2NfbWlRUUEtd0hYaEdENDBZLUU4ei1nS0VqMVBBajJR?oc=5",
+        "snippet": "TellyReviews \u00b7 Fri, 04 Dec 2026 17:03:45 GMT",
+        "people": 0
+      }
+    ],
+    "source": "GDELT 24h timeline + Google News",
+    "per_hour": 0.2,
+    "current_rate": 6,
+    "betrayed_total": 89,
+    "articles_with_count": 89
+  },
+  "generated_at": "2026-12-05T04:40:12.658568+00:00"
+}
