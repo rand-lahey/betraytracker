@@ -1,0 +1,989 @@
+{
+  "keyword": "betrayal / betray / betrayed / betrayer / betraying",
+  "history": [
+    {
+      "t": "2027-01-01T17:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 0
+    },
+    {
+      "t": "2027-01-01T17:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 2
+    },
+    {
+      "t": "2027-01-01T17:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 3
+    },
+    {
+      "t": "2027-01-01T18:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 5
+    },
+    {
+      "t": "2027-01-01T18:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 5
+      },
+      "total": 5,
+      "per_hour": 10
+    },
+    {
+      "t": "2027-01-01T18:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 9
+    },
+    {
+      "t": "2027-01-01T18:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 9
+    },
+    {
+      "t": "2027-01-01T19:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-01T19:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 4
+    },
+    {
+      "t": "2027-01-01T19:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 3
+      },
+      "total": 3,
+      "per_hour": 6
+    },
+    {
+      "t": "2027-01-01T19:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 6
+    },
+    {
+      "t": "2027-01-01T20:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-01T20:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 5
+    },
+    {
+      "t": "2027-01-01T21:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 3
+    },
+    {
+      "t": "2027-01-01T21:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 3
+      },
+      "total": 3,
+      "per_hour": 5
+    },
+    {
+      "t": "2027-01-01T22:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 4
+    },
+    {
+      "t": "2027-01-01T22:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 6
+    },
+    {
+      "t": "2027-01-01T23:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 3
+      },
+      "total": 3,
+      "per_hour": 8
+    },
+    {
+      "t": "2027-01-01T23:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 5
+    },
+    {
+      "t": "2027-01-02T00:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-02T00:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-02T00:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 6
+    },
+    {
+      "t": "2027-01-02T01:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 6
+    },
+    {
+      "t": "2027-01-02T01:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 6
+    },
+    {
+      "t": "2027-01-02T02:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 4
+      },
+      "total": 4,
+      "per_hour": 8
+    },
+    {
+      "t": "2027-01-02T02:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 8
+    },
+    {
+      "t": "2027-01-02T03:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 3
+      },
+      "total": 3,
+      "per_hour": 11
+    },
+    {
+      "t": "2027-01-02T03:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 10
+    },
+    {
+      "t": "2027-01-02T03:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-02T04:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 3
+      },
+      "total": 3,
+      "per_hour": 8
+    },
+    {
+      "t": "2027-01-02T05:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 4
+      },
+      "total": 4,
+      "per_hour": 9
+    },
+    {
+      "t": "2027-01-02T05:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 8
+    },
+    {
+      "t": "2027-01-02T06:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 8
+    },
+    {
+      "t": "2027-01-02T06:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-02T06:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 3
+    },
+    {
+      "t": "2027-01-02T06:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 3
+      },
+      "total": 3,
+      "per_hour": 6
+    },
+    {
+      "t": "2027-01-02T07:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-02T07:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 5
+    },
+    {
+      "t": "2027-01-02T07:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 4
+      },
+      "total": 4,
+      "per_hour": 9
+    },
+    {
+      "t": "2027-01-02T07:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 3
+      },
+      "total": 3,
+      "per_hour": 9
+    },
+    {
+      "t": "2027-01-02T08:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 3
+      },
+      "total": 3,
+      "per_hour": 10
+    },
+    {
+      "t": "2027-01-02T08:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 11
+    },
+    {
+      "t": "2027-01-02T09:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 8
+    },
+    {
+      "t": "2027-01-02T09:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 6
+    },
+    {
+      "t": "2027-01-02T10:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 5
+    },
+    {
+      "t": "2027-01-02T10:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 3
+      },
+      "total": 3,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-02T10:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-02T10:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-02T11:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 5
+    },
+    {
+      "t": "2027-01-02T11:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 3
+    },
+    {
+      "t": "2027-01-02T12:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 2
+    },
+    {
+      "t": "2027-01-02T12:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 3
+    },
+    {
+      "t": "2027-01-02T12:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 4
+      },
+      "total": 4,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-02T12:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 7
+    },
+    {
+      "t": "2027-01-02T13:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 5
+      },
+      "total": 5,
+      "per_hour": 12
+    },
+    {
+      "t": "2027-01-02T13:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 10
+    },
+    {
+      "t": "2027-01-02T13:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 6
+    },
+    {
+      "t": "2027-01-02T13:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 5
+    },
+    {
+      "t": "2027-01-02T14:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 0
+    },
+    {
+      "t": "2027-01-02T14:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 0
+    },
+    {
+      "t": "2027-01-02T14:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 2
+    },
+    {
+      "t": "2027-01-02T14:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 2
+    },
+    {
+      "t": "2027-01-02T15:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 4
+    },
+    {
+      "t": "2027-01-02T15:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 2
+      },
+      "total": 2,
+      "per_hour": 6
+    },
+    {
+      "t": "2027-01-02T15:30:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 4
+    },
+    {
+      "t": "2027-01-02T15:45:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 1
+      },
+      "total": 1,
+      "per_hour": 5
+    },
+    {
+      "t": "2027-01-02T16:00:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 3
+    },
+    {
+      "t": "2027-01-02T16:15:00+00:00",
+      "counts": {
+        "reddit": 0,
+        "twitter": 0,
+        "news": 0
+      },
+      "total": 0,
+      "per_hour": 1,
+      "betrayed_total": 41,
+      "articles_with_count": 40
+    }
+  ],
+  "latest": {
+    "t": "2027-01-02T16:52:17.983444+00:00",
+    "counts": {
+      "reddit": 0,
+      "twitter": 0,
+      "news": 102
+    },
+    "total": 102,
+    "platform_labels": {
+      "reddit": "Reddit",
+      "twitter": "X / Twitter",
+      "news": "News"
+    },
+    "recent": [
+      {
+        "platform": "News",
+        "title": "This is corruption in plain sight and a profound betrayal. We cannot normalize this.",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUUVLTXk5VDBMS2pFOTczZmptNXdTT01LR0w0b2dPU3VRa3hoYURieFczM0NnVkEzaVRhcUxoNF9rYlJXaGlXZlhRWjdJQjJXbW5hcDVFZlFZdHVnaUNlaVcxbkhFQVNQdEZXWTdoUjJNMlV6bTRIeThXNDB4bmdjRDhpbEZrU2UzbGdNSjlBblZORzZMbTJCRkNiZ29UbVhXTlVaYkpaX2VTQ3hkZHRqdzBCaEY1YjFkV0xjc1NIZGJScTVSTE8xVG9R?oc=5",
+        "snippet": "US Senator Cory Booker (.gov) \u00b7 Sat, 02 Jan 2027 10:52:35 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Naraku Helps Kyoki on WWE SmackDown Years After Betrayal",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnJIMV8wMEoxcDRpOEZBZDZ2LTRHOFpFdE13SlItVUlGdmZDb1VJWnlyb2ZTcHlfNXJqZGY5elRqLVViNnNsVVo1cnZWckpuSG5DdEJaUVRfNkRGZHgtRlRHVjI1WHlsSE1zSUw2bzVVcTNiZ2Rwa3dwV3pKcDE5amtIMkE?oc=5",
+        "snippet": "Men's Journal \u00b7 Sat, 02 Jan 2027 15:21:42 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Betrayal in Bohemia: Who betrayed Czechoslovak democracy in 1948?",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZENOVWRFUVd6Um9CazAweEc5NmZWeHNOTTZYb3kyMlpXa3JnN01mVktSZmR0UXIwVmJLd0V6VURlOU9TWWNheWdud1lyVVFvSTZISktUSTNSV2VmUS1vMVFXdWNqLThONkNFbmNpcG15dnROd1lFT2hkNnVuTEpoZUs0Y3doXzZWUXVsMnVEYW43bVFn?oc=5",
+        "snippet": "Radio Prague International \u00b7 Sat, 02 Jan 2027 03:19:36 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Labour is betraying young workers, says SNP",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SS2hmbmNDZmdrelN2SGtYZ3VFeWd5NHgteWhkZEoyLWNTQ2NEQzBwdjlhS1Zab3JKbXNhRmtqa081c2s4QmhyYTV5YlN6UllIeEpfZG9tQkxtNVhsbDZ1TTBJeXdFV25LanNLVnFRRkc1SUhWRUNnN0xZSFY2czA?oc=5",
+        "snippet": "Morning Star | The People\u2019s Daily | Morning Star \u00b7 Sat, 02 Jan 2027 15:38:40 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "GH Spoilers: Will Monet Seek Proof of Michael and Jordan\u2019s Betrayal?",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOajBuVDVYQ3ZpWTB1dzN4amlFY2ExM25oQzdGYjE2SXpHTlFybE5GRjRZVGZQVVpEMGp5bGdENFdDVUo1UWVMYnM2MmMtVkpKTVcyLWFrVFk2Nms0SFk5cEtUdVFsdThSOGJJT09HdmRObGt5NnpZRVlMQmxCN01lc292c2gzZk5JZjIwWUM2VDNYejZ3SW96bllvNnFaZm9DMElueUVvZTU2TFd5MmE2Q2dMeGFUbnpubHlLaERTNGVpUkR1WkNNZDJPeWQ?oc=5",
+        "snippet": "NewsBreak: Local News & Alerts \u00b7 Fri, 01 Jan 2027 18:08:46 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Gh Spoilers: Will Monet Seek Proof of Michael and Jordan\u2019s Betrayal?",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvSkJNQlNnc1pDa2JtRUhjQ1FDWHFtTlpqVFp3UzFXMkgtcS1tNnFOd3FHclhRQTdvNFFIZ2o0SHBMSHhIZlZUYTJ2Z2tWbzUzXzFHNEFrMTZNajVTVDlpZGZmZVg?oc=5",
+        "snippet": "IMDb \u00b7 Fri, 01 Jan 2027 19:24:57 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "2027: \u2018Tinubu Will Be Betrayed\u2019 \u2014 Prophet Joshua Iginla Releases Fresh Prophecies",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU0Y2a1Frb0ROWjRMdnRKMmt1VzVSOTlHT3A4SDhad2ViS0hYMXVmSGxMeFhrZ2Zla25jMzU0ZEYzUG5FMVNNLXU5ZU0yMjdqbFM0MkNRX2UwQWdEZWdYZGpXLVlpVmU4UjZGUWV5aWM3X0ZTcFM4LXRNNVM3OGM4NDktNTQ3THFXOWJBYldPcmRTWk1rcmJBUTdyV0ZOS1U0?oc=5",
+        "snippet": "LEADERSHIP Newspapers \u00b7 Sat, 02 Jan 2027 12:32:20 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Implementing referendum verdict essential to avoid betraying nation: Porwar",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JM29zY2k5TXFYZVJFczVFYVhueDg2UWhjWjhLcWFjR2F0YW5jakJRdTZtcWdxb1Z3UGVvbUZsTzZGUWs4U1RXVmt3?oc=5",
+        "snippet": "Daily Observer \u00b7 Sat, 02 Jan 2027 08:43:11 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Betrayal shock for Kenan Y\u0131ld\u0131z! His girlfriend cheated on him with his teammate.",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVDlOWndJS1VoUkxJNlF5ZGhVdW9LUjlnNTlhUG53WkdZTmh3TWpEQ0FJdG5VQ3VBX1RyX0tOcEdkVlVYSmhRdzI4a1NDby16T190eXdobXdBdGcySFdIUERBTmJTaE5OZkFlQVhEV2w4X0QwTE1QMEFBUkF0ZFN5bmlfYklYUQ?oc=5",
+        "snippet": "Haberler.com \u00b7 Sat, 02 Jan 2027 11:04:06 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "How Nnamdi Kanu\u2019s trusted lieutenants betrayed him \u2013 IPOB",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdmxSeG1YbXJTODU4QWpuWXNUa3pPdk9od09vQ1ZPYnpNVjNrR3ZOa2RfMlA1NkEtbmhfRXhfMmphRkNxT0diNTVSZWZ2dXpQT2FaeFNaWEtZYV9GSjA1VE5BcDFWbDl4cXcxYkp2QzR3RzA5b0h0MmhOeGNLcDZGdDBIcEpyN2Q3clVhYnBlbHJRWTdBVGlz?oc=5",
+        "snippet": "PM News Nigeria \u00b7 Fri, 01 Jan 2027 19:57:48 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "MoD denies pension debt cover-up as veterans told to repay thousands in 'staggering betrayal'",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTTBXa3ZRUHBWZWxqMlhLR2hUV1Z2UXlaN3pJSExobGluQU1Cb05za3BpUkxGNm8wVDBTSDF4Ry1WUkNZdzFwbFFKM1hsWk1NSFdUTWJSX1N0VGkxUDhqWjF4QlF0TUJpSDlTSGtrYXJkSWIwZ25xRWpkazk3eVRNVDFtOG40eGtfTF9uMDdSTExMOG41WkVVRjVfek11OHd2dGdsMlpBY1RRWlFVRkd3NjE5XzVnNVlGOVFUdFBoS2c0UDJIenh6aU0yeXEtS1N1LVlqcnoxVXI1QQ?oc=5",
+        "snippet": "Trending Now Infrastructure \u00b7 Sat, 02 Jan 2027 08:31:25 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "No one should be surprised by Trump\u2019s actions \u2013 he\u2019s holding on to power by force",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWZfNmswN1JpcWtTaE9fdkx0WnZEYTBUd202dVJTazRDeEtuUzliX1U5dzdta1lWM2g4UUNXQlRrNzZyQ05TcWpvTU5tbWUxZUZLUE11N3l2bWtaRTd6dGY3cFZmRTJ1cFhOUVgzbG5IX2FwVlFWY2NRMW9oWmMwZ04yRlZuNEtieFE5SktCdnJqZw?oc=5",
+        "snippet": "The i Paper \u00b7 Sat, 02 Jan 2027 07:00:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Betrayed by a Guarantor: Police in Ethiopia Rescue Kidnapped 6-Year-Old",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVE10SjJVeWVHZ2R2a0xWNHViZms1YWhMWjlaVktJNlBWVE03QXQ4VnlXZW9aS3EzaGpCU3ViSnNzVFIzLWg4bE5remJHQnJ3dmlTVFlCVDBTWFhVdlVQZUF4cTBNc2ZFTlZQRGlRak83Q3JBQ2RoeU04MzVHODNoR2tUVk1ycUNtRWczYlNaQTU2OTFTbVFFUw?oc=5",
+        "snippet": "Fidel Post \u00b7 Sat, 02 Jan 2027 02:29:33 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Congress betrayed people through guarantee schemes, alleges BJP MLC C.T. Ravi",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3dpbVBieHpwekxGY2E5WDBwTWFaNmFOWGtpZk9IenM4ZzRFTGktUWp1TmdHcDZNYXVzSERWUWpyQTkzWFRaMGlVdnBrLTBQUzdaZ29lWEdRTmFlUHlaczhlR2ZSYTl2Y1JMWW5MN1JyYkRsZ1dOZnQ1d1RCbnFZd181eHBTMXc4dmhZMmdHUlBFbmw4RGFkMGwtUjUyVVBqajYzS24tS1ZyOFJ6Y2hHZkhyQjJhRTg?oc=5",
+        "snippet": "Mangalore Today \u00b7 Sat, 02 Jan 2027 06:07:21 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Two Best Friends Betrayed Each Other For The Crown Prince Until He Chose A Quiet Maiden",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmVl95MERpMWFEb3pZZnBXTWxoREwzQTZ0bHJnNTdHYTh6bjJvUTVRbC03alVaQkdsaWdzbER2YnFNRWFVMXFrVTlsYzBseXliN00yTURrVnVpTjB50gFeQVVfeXFMTVBtYUJURTVsTzlEQ3dFREJCMDlmdWdJQnNONy1CREh1NnVtMzh4RzNwMkR5bUx6dTJlV0lmQTk5NVNjdWVaWFNVT0EzQTNsajgzQmFhSnN6djU0OFcwdw?oc=5",
+        "snippet": "Modern Ghana \u00b7 Sat, 02 Jan 2027 03:32:19 GMT",
+        "people": 2
+      },
+      {
+        "platform": "News",
+        "title": "Chelsea transfer news LIVE: Latest updates from Stamford Bridge",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVV4TDJ6RjdBUnAtYWxoWDJtTEN0ZUpvRzEwSTB5YW16dEx6bGxJR1hlRHBLNWlGOThGbDM4djlOdG1KbkoxblV5N2FTZW5Jbjhhc3VSbmh6cFFkMV8tWnFNRWxkVDJZUkpreGZPRVdCSE9kQk5jTWk1YnZxc1NvNVJ4WHBhQTh4WnNWX01WM3FZeTN6aXBLNm1pQW1xVU9rWGdLRGNfT2YzbDBBRUFFRGpoSERncGsyaFE?oc=5",
+        "snippet": "The Irish Sun \u00b7 Sat, 02 Jan 2027 12:32:38 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "IPOB: Kanu appointees betrayed him, misrepresented his position on sit-at-home",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRHpoWmY2d2NWd0ZYa2xxdkdweXRTMy1Gd1NPTk9BUlFBcGNxakhiNS1ZNzVCM3dXcWtiOFJha0EtUjgwNzNfbFdtNWFsSERkcmZibzBWWUF6V1RaUS11N2wxZVVsOWFBUWtYd1lEaXBBZE9TTHJSUmVHQ3lDVGdJUUtWTHd6b2k5RU5paHRUUEFmRmx0ZFVxTndqN1NMWm1GV1M4?oc=5",
+        "snippet": "TheCable \u00b7 Fri, 01 Jan 2027 19:37:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "\u2018The Bold And The Beautiful\u2019 Spoilers Update Monday, January 4: Steffy Drops Betrayal Bombshell & Dylan Takes The Bait?",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJYktXUkxleXFaWHZhd08xejNIRFFralZVaFo5ZktvZXdpZWFyX2hmbVB4YnZnWG0wMEs2UVBwbUVhQ3RMcTYzRzBmT04xd3JyUHUyZjFocGhuWnJOVnh5cg?oc=5",
+        "snippet": "IMDb \u00b7 Sat, 02 Jan 2027 03:20:56 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "NPP foot soldiers enjoy when their party is in power, NDC foot soldiers complain when theirs is in power: Has the NDC betrayed its own grassroots?",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcl9FSVFPT29qSjg5UzJRMXdlMkpiUURCRmRMaTZLcGljZ245LURnY3JlTXhGRzVEVUR1SGJBeW9IckpEbnAwYU9HYnhWSEFRdXBoS2x1ZVo3OUpCZ2ZRRjZlY2R5ZDlSemJoN3JmNzVraklmSVY5SndOcDd6NmVkN0U5X3llMTlyOWRUZ19xaHp6dUpHZ0k2YdIBlwFBVV95cUxOWFZ4NUhpRDMwTzNUcENTaEFvUl92aWhFWjh2b1JGUUxVTUQ2SXgtc1RrQmNWaTYzV0RTTEpDNHBsTDBsUS1YcnBQOGMyTjd0Z2w1ZEVXUm53ZjMyMWFaT2dpM1dhZVNfNUpYOUVjd2FwNlJVSzFhaTA2WFlZWG1hbVJ1RmplQ0JIbkJrTGhVSUxhV1otUWZr?oc=5",
+        "snippet": "Modern Ghana \u00b7 Sat, 02 Jan 2027 11:25:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "The Traitors returns to BBC One on New Year\u2019s Day for a fresh game of lies and betrayal",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CajRIbU9tUDhQNmRsV01DVmFYVUxFbXU0eVlSZDlUVE9VOFhPdFFYQVVrZGNFeXJQMmt6Vy1EVzBlMC1ZSHlLU1VIQlBkckUtd0FiLThKczlyU2M?oc=5",
+        "snippet": "ATV Today \u00b7 Sat, 02 Jan 2027 11:06:49 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Jang Donghyuk: \"President Lee, what you are doing now is nothing short of betraying your parents\"... Holds Rally in North Chungcheong Province",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QNUhMYWxJRlhrQmMtWjZLT2lhYlp4VGprRUx4RDMxakdSU1A2WUplSFVRaFBIcnpvWWlOUGFMeF9qMzRwZ2FCV1JjNWY2UXpQZG5MV0xDNTU4V3Rxd1dlNWJJcDI?oc=5",
+        "snippet": "\uc544\uc2dc\uc544\uacbd\uc81c \u00b7 Sat, 02 Jan 2027 04:13:21 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "The Traitors bosses on \u2018high alert\u2019 for leaks after star leaked \u2018DISASTROUS\u2019 spoiler in \u2018high level blunder\u2019",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX1B6Y2ktSlEwMXJMTFgyazhub05NUnFBaUVhbURzdUxKZ29ZMVhfRFhtUnppV0lQTWZtX25wZ09veVNOdEhOQ1lLUFUwZFFHbGoyRXBvbGtFOFpaTlRRMFV1ZHRaUlJDRXk2Z3o4VkJUOFhMOGt0SjZ5UEFCdWYxYjJid0JaSFE?oc=5",
+        "snippet": "The Sun \u00b7 Fri, 01 Jan 2027 21:05:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "A Betrayed Youth",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLTlRXzc3dGRiOHJZbm1zc25ROFNTTENMdXhkQl9sZk5OLTZMMDMwVnRCSXRlNDFzWHpRR1RlSkRpYXU0dy1YYlVFRkNRdlZrYmdDeTlYbTBQRGplUUtJZ0EyOFZQd0puNlA1cUc4OS1CMElralpfWENEeG9scGlsMkIxQUlkcEk?oc=5",
+        "snippet": "la Repubblica \u00b7 Fri, 01 Jan 2027 23:01:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Chelsea transfer news LIVE: Latest updates from Stamford Bridge",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWVRUNlI0QU5leDlXWUpNOW1QNXRpaTI3STB0YWhjNGxEazdWcDhKaHNjQ0V4d1ZlQm1ETGZmNmN4R1g1eHB6Z2tsRERzbHNnMThXVWs1a3c5WUFkcGtOcHNTZFl4QmN6Z3pOX0pwNEJuQmZuVnBReF82UlBfVjJhMUk5MFNSbVp3UTBsYkU3Z1ExdWk0aXUtSnFockc2SU9PcE05d3kwYXRoWGFIcVNnN0tXQQ?oc=5",
+        "snippet": "The Sun \u00b7 Sat, 02 Jan 2027 05:10:36 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "IPOB exposes those behind sit-at-home, devastation of South-East",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUNpSHVVVTBmY0JZOHBTNUlsVzUzdjhzeFljNW52SndTUDhLUE5zZ2g3QkFIQm5GRjFWN1VhaEc5cktnTGZwZzJGR242cFlJM0p0d3lrUllwaUhUNmpDUjlESnFqRDZIR2QzYzk1QjhxV01DTVNOUjVDTTBSenR1NVpmeFZmUTZzT2c?oc=5",
+        "snippet": "The Sun Nigeria \u00b7 Sat, 02 Jan 2027 02:09:48 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Suffolk homeowners furious as 'industrial park' appears outside their windows",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSlZqb1plcmlYbTE3cXp1X3psN1FxQVJVNlpzUUptcDNFNEkxemxNLWd6dk5hdXVqWWNITkJHeTIyX2t3aEJWNkxDR0J6VjlELXVkU2RubDBXTVNWQm1IYjJPVTJPUWplaWd5Tm9Wbjloam1yaUUwamZzSnAwdUR4N1F2MHNyUVNFSF9VZTFDbUE?oc=5",
+        "snippet": "East Anglian Daily Times \u00b7 Sat, 02 Jan 2027 06:00:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Emmerdale star says 'Graham's world gets more complicated' in twist-filled 2027",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHNQZURiUlZ1VGFNWmQ5UzFublJ2QzhHbGxULTE0M2xmaEl6VTNSbXcxVGtoeVFLQW5ZcFE0NUFXeG9RcjV0V2NXSTJpSkc2VG5UbVh1eDhmUEM0c0ZPOVg1T1BxSHd6aDUyRnJiRTR4VTZveEdOZ1ZCMWdlTnFWR1V5U25XQQ?oc=5",
+        "snippet": "AOL.co.uk \u00b7 Sat, 02 Jan 2027 07:34:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "2027: Prominent Pastor Iginla releases key prophecies",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vWEk5SDhDZlB2eTYxaEtraTl6ZF9mYnFMYUZzS1pxek4zSzdGS2ZvVWRUODcwU3Iwa2czNVhhSlNSMEhUczBHemN0LWk1Rm9KMVlRcXF1cU9nOXVVS2l1Y09mN1lKNzNTRkNjQXZvSzcxZDNRdzNSTTlkTnQ1ZE0?oc=5",
+        "snippet": "Blueprint Newspapers \u00b7 Fri, 01 Jan 2027 18:08:55 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Crazy story!#betrayal#unfaithful truth #cheatingcaught",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdEduaUVnOHItTG9JUXZWMUtXcWlhUjkyLTBTcE1WOVNvSzc4cXk5YnJqcmw4dndoUGw5ZkNBY0swYldKU3M5SGs4QW4ydGZxLU9RbmtTSXJPODZPQ3Z0RElXUmw4ZjZMTGswSjY2VXZsYlpMM3VndWJ2QzZmMldaYTE4VFhPNGpKejZKelRxaDlQZ1U2Y0pISS1NRWFFVDRLcWZkUjZfaURfV1o3UEFtek5HaGVCYVk?oc=5",
+        "snippet": "NewsBreak: Local News & Alerts \u00b7 Sat, 02 Jan 2027 11:39:39 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "\"Broke his ankle. And then betrayed me. Son of a b****\" - AEW star on working with Adam Cole",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYmpNbklKREVrWGlwN2J3ckhldWdRUlV3QlNSaDNVaXgwVzFuYUVsbVJyeV9jMWNOdmFaZGhxdl9tMHFnTG9teWh5ckJEdXJiZkY4SkFFc3VLSXdKTTVtM19ob3F1LVZ5emxGeUQxSG5CdnFIczNsMVpHNlBnd0RDS3AwamxMRjNGOWZMZ2h6WWw4bWxMZDdzSmtiUFRSUQ?oc=5",
+        "snippet": "Sportskeeda \u00b7 Sat, 02 Jan 2027 14:46:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Anupamaa: Rahi and Prem are shocked by Ansh's betrayal, Anu gets hit on the head",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHp1ZXJ6RjFaQUwtbl9zdWFZZEE1YnRoX193TjFBaVZLQlA1NlRDcXBLUjlnSEliTTd0Y1B1YU43V0ZHRjI5My1VbVJUR2Y2MmdXd3ZuZG5OdDJsbFNJc3Q2ODk2NW5IbnZfb3hWQmJGOXpGRjlmRXFQdW1ORHE5aVVxTUVrcHhhMWJyLXVOQnR6cHVVcEdGWUJrNVFHSUJGSE85YlhFQWNGMlV1UkROcWZ4LTdPNlVjY3BXUA?oc=5",
+        "snippet": "India Forums \u00b7 Sat, 02 Jan 2027 05:50:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Paul Maged\u2019s Betrayed Is An All Chorus Anthem",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbXIxRDNHV0lILVNvU0ltUFdNVTBnelBjT1kxMV9MRHlyU3gxR05KOENYZU5zd1VtRnBxOFRTanZNWUVZTzF4UFBpR2FuOXg0dUV6YmVNUzFiT2JnU1dvVkR2WFRnSG9DZzF1NzN6Zmtqdi1OZW5ZaGRYRFJhenc3d2RoOEltdw?oc=5",
+        "snippet": "Alternative Nation \u00b7 Fri, 01 Jan 2027 17:00:04 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Weekly Bold and the Beautiful Spoilers: Steffy\u2019s Confession Leaves Finn Reeling From Betrayal",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3BaUzg5eldzY2pmdWxjb3ppcFVhWjYyeEE4YnphdWFYdEpsZ0I3eWJyTkZrM1VNeGFNVmVjdGxxN2s5RGFpd1V1eXJWRWFsdGpGTFZkb0FDamI4WXRSR3FHWVUta2FueHFYVExSZnBkQTdiekVvSWc3cW44VEhaa2lLZnFxMG1uQkFfMEFJZy1ldw?oc=5",
+        "snippet": "Soap Hub \u00b7 Fri, 01 Jan 2027 19:00:00 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "MoD denies pension debt cover-up as veterans told to repay thousands in 'staggering betrayal'",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHl5M3pnajNocjFRNWVGeWpDTFZyejBiOXVSY0ViTGNyT2FJajFJVFNfaUdsQjE0cC02MlB4X21uWXliUzVacEhfOEZtQW9FSktMUlUwUlUyajAzNTkweFEzMkN1Yl95Q2VHM0JMa3Y1aFAwUEdqZF9LdDR1VDhGTTYzUQ?oc=5",
+        "snippet": "GB News \u00b7 Sat, 02 Jan 2027 03:22:36 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Benjamin Ayres Reveals Heartfelt Reason Why He's Inspired By His Co-Star Bethany Joy Lenz",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSlFsZDRDSGhkbUxKcDAzT0xvTWE0Yl9jdXRIUE1XeHdqeVcwbl9FSDc3VGNoZEZzNVNfVkpHdmZPUUI3RnNwbnBxZXRXMjJ1RW4zWFlwd1JCNUM2eGx5TlNLUmVTZEFJc2JJOFI0T1JWSHpFN0NoME90aUhHSk9HeXV3d2tJOWJLQkJ5bGViS2Y4YUpIdmc?oc=5",
+        "snippet": "EntertainmentNow \u00b7 Sat, 02 Jan 2027 01:59:25 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "'The Bold And The Beautiful' Spoilers Update Monday, January 4: Steffy Drops Betrayal Bombshell & Dylan Takes The Bait?",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORUM2LXNpMDNtYkFGaTVDdXhoVGZRREQ1N0l3TDFyYlpzNE1SYTUzLWtYUTdPbThwZTkwYUVpMjRFb1VaMTN0WUg1RWo2a3lRZldLVXhGR0R5ZkdWOEN3M3Jvc3pURm1iV0xmcW1JUEVPMmhQdUhkZW5ydFI2Ujg0Q20tTnR0NnloMEVocTduMVQtZGFSOUd4ZU5Pc25lNkp0bU1nZGVIcS1nbkNQbDR3TmxMMDMtVm84ZFA5UEpiMFVXUE1nNXgzajRnclVqUUUzTDBOM2tFLXpBdFROQ2IwbV84dkZKQTA3OUlmbnc0SVJjUGM1ZEFtRTc3ZGo?oc=5",
+        "snippet": "Celebrating The Soaps \u00b7 Fri, 01 Jan 2027 23:24:55 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Emmerdale's Beth Cordingly Reveals Ruby's Heartbreak Over Caleb's Betrayal",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbGdMSDNrbmxtYXVuR0F1ZHoycU1BU212cGJoQ2p2aXZ2TWdhazhXWDZRV2ZqMHlmelJDUnhNQ2o1cUI5MEpxSllkbXZ3b1F2czd3T3NrUm96ZTRYRXVGRmpQRkJpQXBHVTlGWGJ3MDJXWjZIbVBzc0hYTTNXd1NJaC1EVEliRm9zQ2pYdUhENnFCS2FtMzdJSFJKT09jOFNnM25SUk8tQQ?oc=5",
+        "snippet": "SoaplandTV \u00b7 Fri, 01 Jan 2027 20:03:42 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "WATCH VIDEO: Wife Catches Husband Cheating With Her Own Mother \u2013 But Her Unexpected Revenge Leaves the Internet Completely Speechless!",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMmRLU2lMT080TTFIc09FX29rdm56a2lxenpKSlhId3hNdHdUSUFlWmdKV2I1Q0tSQldHVHB6N0dHazhvMzlucnpENURJX0wzMklPcVoxbVYwbm8zZzVXNzRZT2tXZG9nc05sN05UUHp6WnFIcVBVdmFDUU42eXpNMFB4cGNiUE01MXpfV1g3TW9Ealk5bk9tbm1sUDB0RVdqclloTUtXRXM2cUR5b3JfSDNMWHBMeGF6ZXVDY0ZuN1FBT0hFMlItV0NHd3RqWkZCRG9KRmhXMjhnNHppWnM2SFF1U09haVU1U2hfZlBfdU43SS1McGI4SFRoa21maF9zY3Q4YWpjZ3ZVZw?oc=5",
+        "snippet": "The Sunday Guardian \u00b7 Sat, 02 Jan 2027 08:32:45 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "Anupama 2nd January 2027 Written Update: Rahi and Prem Discover Ansh's Betrayal as Shaun Plans to Target Anupama",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPME9CbUtySU8xUHZLRmpLZFNoNmNnd0xidlJyX3YtOXc0a3lnb0RLSEs2b1Z4SkVFNVZCdXhFQlF3VXpVUnRaTlBjbXVzNjhpaGlwUDFQaUZTRjhDUXIxVm9BdVlNV2Nkb0ZBYTBKaEw0bm9VeUdVUklGV3lreXg2dEJxVnF1NVBDX0NRVVF6cVVCWU50ZHZYbE9Oa0RNSmU4ZFZoUFpadm9oZUxtbE04TW9vaGhMcElzY1pTVHQzWVZQN3oyazkxYUp6MFUwRC1CTHNoLXNaQ0NQVE9lRDdhag?oc=5",
+        "snippet": "TellyReviews \u00b7 Sat, 02 Jan 2027 08:56:32 GMT",
+        "people": 0
+      },
+      {
+        "platform": "News",
+        "title": "'You are the traitor': TMC factions trade barbs on first foundation day after losing power",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZWVCR2QyVjd3cS1sZHZzU0dld29LZnp6YjB6bEtEY1VLM0NrOEV5andJeXA5Y3RWV2o2UktZdlFxcjZoZkR0Xzl2UVFweFhUTHNkN1I5YVJRTjd5QkRXMGdrWVBHVWxhZVV0UVh2MGR2ZXlRQnhocFExU0NHcWdzNkhuT1ZmOWdIVy1DOE1rRkxVNlJCVk5pM2RFYmhzNFI1TGZfS2xTVVRNbjlMWjdMMk1ESVItbExKLVU4cFVrdkJSYllZbUpKU0kzUVpQMWd4NVNNOF9QLTBlZVAtMktDajRGM2haNV9xZS1NeDNOeHJZUE9kck9yVmw1YnNsc1AzMkdYaDdaQ0Q?oc=5",
+        "snippet": "Dailyhunt \u00b7 Fri, 01 Jan 2027 19:43:19 GMT",
+        "people": 0
+      }
+    ],
+    "source": "GDELT 24h timeline + Google News",
+    "per_hour": 4.2,
+    "current_rate": 1,
+    "betrayed_total": 41,
+    "articles_with_count": 40
+  },
+  "generated_at": "2027-01-02T16:52:17.983444+00:00"
+}
